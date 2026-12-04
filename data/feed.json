@@ -1,0 +1,1044 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-04T02:57:11.731Z",
+    "source": "CoinGecko Onchain API (public tier) + Solana RPC",
+    "agent": "longtail-scout/0.1.0",
+    "network": "solana",
+    "poolsScanned": 40,
+    "tokensScreened": 28,
+    "attribution": "Data by CoinGecko API",
+    "briefsAt": "2026-12-04T02:58:31.259Z",
+    "briefsModel": "z-ai/glm-5.4 (ZenMux)"
+  },
+  "tokens": [
+    {
+      "mint": "Cu5zHJFi1SUYWXo2sHPEZWNjQse1N8FLY9zxmWhL4Voi",
+      "poolAddress": "6rwER8akCvaYDqHTcSPXAY2kCmKSUu6wdziPTTR28csN",
+      "poolCreatedAt": "2026-12-04T02:54:23Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000018856847026230737,
+      "liquidityUsd": 18269.6272,
+      "volume24hUsd": 755.7125390966,
+      "priceChange24hPct": 2.365,
+      "txns24h": {
+        "buys": 29,
+        "sells": 23,
+        "buyers": 27,
+        "sellers": 19,
+        "uniqueTraders": 46
+      },
+      "fdvUsd": 18856.84703,
+      "marketCapUsd": null,
+      "name": "VIRUS",
+      "symbol": "VIRUS",
+      "pairName": "VIRUS / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 59,
+      "verdict": "CAUTION",
+      "flags": [
+        "Pool younger than 1 hour"
+      ],
+      "brief": "VIRUS (VIRUS) launched 3m ago with $18.3K in the pool and $756 of 24h volume. Flow: 29 buys vs 23 sells from 46 unique traders in 24h. Price is up 2.4% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
+      "aiBrief": "VIRUS is a Solana token whose liquidity pool opened just 3 minutes ago (VIRUS/SOL), holding about $18,270 in liquidity. Activity so far is small: roughly $756 in volume from 46 traders, with 29 buys against 23 sells, and mint and freeze authorities are renounced. The automated score is 59/100 with a \"CAUTION\" verdict, and the token carries a flag for being less than an hour old.\n\nBiggest risk: the pool is only minutes old with thin liquidity, so there is no track record and conditions can change abruptly."
+    },
+    {
+      "mint": "BBvRJPcscXAZaMbQb48X3xdyCL35MY9k8UPfJtJvrsBp",
+      "poolAddress": "DFXrk3Xpbtz9ZgG7D9ye4sAd2frPbiao5BpVVGrfUHh4",
+      "poolCreatedAt": "2026-12-04T02:53:58Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000009710006557981072,
+      "liquidityUsd": 16295.4411,
+      "volume24hUsd": 41869.779645101,
+      "priceChange24hPct": 18.763,
+      "txns24h": {
+        "buys": 158,
+        "sells": 152,
+        "buyers": 108,
+        "sellers": 49,
+        "uniqueTraders": 157
+      },
+      "fdvUsd": 9537.51601,
+      "marketCapUsd": null,
+      "name": "BOB",
+      "symbol": "BOB",
+      "pairName": "BOB / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 65,
+      "verdict": "WATCH",
+      "flags": [
+        "Pool younger than 1 hour"
+      ],
+      "brief": "BOB (BOB) launched 3m ago with $16.3K in the pool and $41.9K of 24h volume. Flow: 158 buys vs 152 sells from 157 unique traders in 24h. Price is up 18.8% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
+      "aiBrief": "**BOB (Solana) — Quick Brief**\n\nBOB's liquidity pool opened just 3 minutes ago, paired against SOL, holding roughly $16,300 in liquidity with a fully diluted value of about $9,500. Early trading is nearly balanced (158 buys vs. 152 sells across 157 traders), the price is up 18.8% over 24h, and both mint and freeze authorities are renounced, which removes some common manipulation tools. The token carries a 65/100 agent score (\"WATCH\") and an automatic flag for being under one hour old.\n\n**Biggest risk:** the pool is only minutes old with very thin liquidity, so there is no track record and the liquidity could be pulled at any moment."
+    },
+    {
+      "mint": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+      "poolAddress": "89SBxUToLNADYgVS1L9WNYAnnfvxJkgja3U9e1VRBhPn",
+      "poolCreatedAt": "2026-12-04T02:54:06Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000027960229419564526,
+      "liquidityUsd": 10456.3444,
+      "volume24hUsd": 1367.9735447488,
+      "priceChange24hPct": 1.464,
+      "txns24h": {
+        "buys": 37,
+        "sells": 20,
+        "buyers": 33,
+        "sellers": 18,
+        "uniqueTraders": 51
+      },
+      "fdvUsd": 27960.2294197665,
+      "marketCapUsd": null,
+      "name": "PJ.2.1",
+      "symbol": "PJ.2.1",
+      "pairName": "PJ.2.1 / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 65,
+      "verdict": "WATCH",
+      "flags": [
+        "Pool younger than 1 hour"
+      ],
+      "brief": "PJ.2.1 (PJ.2.1) launched 3m ago with $10.5K in the pool and $1.4K of 24h volume. Flow: 37 buys vs 20 sells from 51 unique traders in 24h. Price is up 1.5% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
+      "aiBrief": "**PJ.2.1 — quick brief**\n\nPJ.2.1 is a Solana token paired against SOL whose trading pool opened just three minutes ago. It currently holds about $10,456 in liquidity, has a fully diluted value of roughly $27,960, and shows early activity of 37 buys versus 20 sells across 51 traders; both mint and freeze authorities have been renounced. An automated assessment scores it 65/100 with a \"Watch\" verdict, flagging that the pool is under one hour old.\n\nBiggest risk: the pool is only minutes old — an unproven token with no trading history and roughly $10,456 in liquidity, which can dry up quickly."
+    },
+    {
+      "mint": "F3rXsu9iCNQKVZwVAJkcZcjdtk4qXj3oyDB9Wtp3pump",
+      "poolAddress": "2YU5gcRQ88L6tdX25BQRr18iUudkRLtgR6DaSmynvjTt",
+      "poolCreatedAt": "2026-12-04T02:53:52Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000005869446624621297,
+      "liquidityUsd": 4212.6392,
+      "volume24hUsd": 7529.0894327085,
+      "priceChange24hPct": 56.349,
+      "txns24h": {
+        "buys": 153,
+        "sells": 92,
+        "buyers": 89,
+        "sellers": 53,
+        "uniqueTraders": 142
+      },
+      "fdvUsd": 6080.535407,
+      "marketCapUsd": null,
+      "name": "BC",
+      "symbol": "BC",
+      "pairName": "BC / IBM",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($4,213)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "BC (BC) launched 3m ago with $4.2K in the pool and $7.5K of 24h volume. Flow: 153 buys vs 92 sells from 142 unique traders in 24h. Price is up 56.3% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($4,213); Pool younger than 1 hour.",
+      "aiBrief": "BC is a Solana token whose pool against IBM opened just 3 minutes ago and holds only about $4,213 in liquidity — so the reported \"24h\" volume ($7,529) and +56.3% price move actually reflect only minutes of trading. So far there have been 153 buys vs 92 sells from 142 traders; mint and freeze authorities are renounced, but the overall score is 53/100 with a CAUTION verdict.\n\nBiggest risk: extremely thin liquidity in a pool that is minutes old — even a small trade could move the price sharply, and there is no track record to assess."
+    },
+    {
+      "mint": "5eLCEAmGD7CwxL4B2sMFRPKSodm5prnwpTdqZG4Npump",
+      "poolAddress": "CFC7xBYtFJR4jDZ5iiYzUymD8trnvfMPZZTA9YYpiXnZ",
+      "poolCreatedAt": "2026-12-04T02:54:04Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.0000031405933216713133,
+      "liquidityUsd": 3494.1553,
+      "volume24hUsd": 3093.0455225462,
+      "priceChange24hPct": -6.102,
+      "txns24h": {
+        "buys": 22,
+        "sells": 27,
+        "buyers": 22,
+        "sellers": 21,
+        "uniqueTraders": 43
+      },
+      "fdvUsd": 3140.593322,
+      "marketCapUsd": null,
+      "name": "Jarvis",
+      "symbol": "Jarvis",
+      "pairName": "Jarvis / OPENAI",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($3,494)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "Jarvis (Jarvis) launched 3m ago with $3.5K in the pool and $3.1K of 24h volume. Flow: 22 buys vs 27 sells from 43 unique traders in 24h. Price is down 6.1% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($3,494); Pool younger than 1 hour.",
+      "aiBrief": "**Jarvis (Solana) — quick brief**\n\nJarvis is a brand-new token: its pool opened about 3 minutes ago and holds only ~$3,494 in liquidity, with roughly $3,093 traded so far. Early activity leans slightly negative — 27 sells vs. 22 buys from 43 traders, price down 6.1% — and while mint and freeze authorities are renounced, the automated score is 53/100 (CAUTION).\n\nBiggest risk: extremely thin liquidity in a pool under an hour old, meaning small trades can sharply move the price and selling may be difficult."
+    },
+    {
+      "mint": "7uusZwpzHMyXeyn6w5gTTBcykPv583PvBsYZuEVjmL4S",
+      "poolAddress": "AaW8wUxdd8HY5FdDWW9YU686uDnqHuXzbdtTAuFPESBf",
+      "poolCreatedAt": "2026-12-04T02:54:58Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 0.000004338003072481014,
+      "liquidityUsd": 3322.8661,
+      "volume24hUsd": 1029.775504821,
+      "priceChange24hPct": 10.372,
+      "txns24h": {
+        "buys": 8,
+        "sells": 5,
+        "buyers": 7,
+        "sellers": 1,
+        "uniqueTraders": 8
+      },
+      "fdvUsd": 4338.003072,
+      "marketCapUsd": null,
+      "name": "BOB",
+      "symbol": "BOB",
+      "pairName": "BOB / IBM",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 50,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($3,323)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "BOB (BOB) launched 2m ago with $3.3K in the pool and $1.0K of 24h volume. Flow: 8 buys vs 5 sells from 8 unique traders in 24h. Price is up 10.4% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($3,323); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "RMcjpKVF1i7uWK5G6q13BYE6eCsgEdP9xT8ojnL4v3Z",
+      "poolAddress": "GemwtQyQ48sjwMvLbZCtqH13ASnQqcppqajuVVtgGtnB",
+      "poolCreatedAt": "2026-12-04T02:54:38Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000002800576253541435,
+      "liquidityUsd": 2554.1422,
+      "volume24hUsd": 1358.5728137202,
+      "priceChange24hPct": 31.247,
+      "txns24h": {
+        "buys": 18,
+        "sells": 7,
+        "buyers": 16,
+        "sellers": 7,
+        "uniqueTraders": 23
+      },
+      "fdvUsd": 2800.576254,
+      "marketCapUsd": null,
+      "name": "Virus",
+      "symbol": "Virus",
+      "pairName": "Virus / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($2,554)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "Virus (Virus) launched 3m ago with $2.6K in the pool and $1.4K of 24h volume. Flow: 18 buys vs 7 sells from 23 unique traders in 24h. Price is up 31.2% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($2,554); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "J1JQZ3bdXAQi6fokuBgYSSR5HFYQFbyrgarUTrZLJpyD",
+      "poolAddress": "HzR7RJd7oerVQwupccAs41kdw5FDZiN2xj6wGqGoeE9N",
+      "poolCreatedAt": "2026-12-04T02:54:42Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 0.000029878486631240513,
+      "liquidityUsd": 2174.7699,
+      "volume24hUsd": 1099.0022631104,
+      "priceChange24hPct": 6.68,
+      "txns24h": {
+        "buys": 24,
+        "sells": 24,
+        "buyers": 21,
+        "sellers": 17,
+        "uniqueTraders": 38
+      },
+      "fdvUsd": 29878.48663,
+      "marketCapUsd": null,
+      "name": "Jordglob",
+      "symbol": "Jordglob",
+      "pairName": "Jordglob / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($2,175)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "Jordglob (Jordglob) launched 2m ago with $2.2K in the pool and $1.1K of 24h volume. Flow: 24 buys vs 24 sells from 38 unique traders in 24h. Price is up 6.7% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($2,175); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "8yJ4GeSmXgQ98qV5UbrPoUepYa6ZZnyDMtWjFmMvuL4Y",
+      "poolAddress": "ARomhUg1JTWgVJ3PX3wyorBX2Kr8cPiAV4dAsTbYy9yH",
+      "poolCreatedAt": "2026-12-04T02:54:08Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000035467389143509345,
+      "liquidityUsd": 1933.7354,
+      "volume24hUsd": 1546.851527069,
+      "priceChange24hPct": 34.613,
+      "txns24h": {
+        "buys": 52,
+        "sells": 55,
+        "buyers": 36,
+        "sellers": 36,
+        "uniqueTraders": 72
+      },
+      "fdvUsd": 37600.06879,
+      "marketCapUsd": null,
+      "name": "monke",
+      "symbol": "monke",
+      "pairName": "monke / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,934)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "monke (monke) launched 3m ago with $1.9K in the pool and $1.5K of 24h volume. Flow: 52 buys vs 55 sells from 72 unique traders in 24h. Price is up 34.6% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,934); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "2btGv7uMutrAxDfaJ3aoc7wieEUCV6bHmHNvr7Tcpump",
+      "poolAddress": "QE3BPwXVvYmKTJq2mWnnGNqpJJKkYm3htxqF215fgPv",
+      "poolCreatedAt": "2026-12-04T02:54:15Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000002120464389229182,
+      "liquidityUsd": 1771.5587,
+      "volume24hUsd": 1117.1323265277,
+      "priceChange24hPct": -4.141,
+      "txns24h": {
+        "buys": 5,
+        "sells": 11,
+        "buyers": 5,
+        "sellers": 5,
+        "uniqueTraders": 10
+      },
+      "fdvUsd": 2120.464389,
+      "marketCapUsd": null,
+      "name": "SUZY",
+      "symbol": "SUZY",
+      "pairName": "SUZY / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 50,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,772)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "SUZY (SUZY) launched 3m ago with $1.8K in the pool and $1.1K of 24h volume. Flow: 5 buys vs 11 sells from 10 unique traders in 24h. Price is down 4.1% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,772); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "9ffC6iC7CvbZdbdJkK3DDKA3F2LhkqV8JwF4SdWgpump",
+      "poolAddress": "7DRvUve1fhoq8t4KnYr3buGcLih3WWm1Whw8QDCZnxyF",
+      "poolCreatedAt": "2026-12-04T02:54:29Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.0000035785183218283775,
+      "liquidityUsd": 1686.6562,
+      "volume24hUsd": 101.5693523636,
+      "priceChange24hPct": 87.54,
+      "txns24h": {
+        "buys": 22,
+        "sells": 10,
+        "buyers": 5,
+        "sellers": 3,
+        "uniqueTraders": 8
+      },
+      "fdvUsd": 7157.036644,
+      "marketCapUsd": null,
+      "name": "ELIZABETH",
+      "symbol": "ELIZABETH",
+      "pairName": "ELIZABETH / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 44,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,687)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "ELIZABETH (ELIZABETH) launched 3m ago with $1.7K in the pool and $102 of 24h volume. Flow: 22 buys vs 10 sells from 8 unique traders in 24h. Price is up 87.5% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,687); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "8mu2eKocwNNYrtty8mz9FDrYJ9yY3utJ9PR6wGc7pump",
+      "poolAddress": "65pPnNuJvHpkuPnrebkFWcrLYcPepWy9wGnZW8piYfhG",
+      "poolCreatedAt": "2026-12-04T02:54:24Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.0000020559511165615303,
+      "liquidityUsd": 1670.8218,
+      "volume24hUsd": 355.7382566589,
+      "priceChange24hPct": -3.813,
+      "txns24h": {
+        "buys": 5,
+        "sells": 3,
+        "buyers": 5,
+        "sellers": 3,
+        "uniqueTraders": 8
+      },
+      "fdvUsd": 2055.951117,
+      "marketCapUsd": null,
+      "name": "HOUSE",
+      "symbol": "HOUSE",
+      "pairName": "HOUSE / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 44,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,671)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "HOUSE (HOUSE) launched 3m ago with $1.7K in the pool and $356 of 24h volume. Flow: 5 buys vs 3 sells from 8 unique traders in 24h. Price is down 3.8% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,671); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "Dnsu9ZwccnnSvPGraCfyGmQyr3friN3pyPXrxTuTpump",
+      "poolAddress": "A4nB7nH5jbYP1sm1vCSpenJRi8E1FkjL985QufWFsScY",
+      "poolCreatedAt": "2026-12-04T02:54:24Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.0000019664491534794145,
+      "liquidityUsd": 1655.3573,
+      "volume24hUsd": 3177.3745467084,
+      "priceChange24hPct": -6.005,
+      "txns24h": {
+        "buys": 25,
+        "sells": 32,
+        "buyers": 24,
+        "sellers": 21,
+        "uniqueTraders": 45
+      },
+      "fdvUsd": 1966.449153,
+      "marketCapUsd": null,
+      "name": "Darla",
+      "symbol": "Darla",
+      "pairName": "Darla / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,655)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "Darla (Darla) launched 3m ago with $1.7K in the pool and $3.2K of 24h volume. Flow: 25 buys vs 32 sells from 45 unique traders in 24h. Price is down 6.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,655); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "osk94km3qjbQbnoy2sn9PDqNmpazmbPzVKCtdzopump",
+      "poolAddress": "44guMansFxcW3sdubLPCVcKniNBnTuZS5RZtVqCvMKkT",
+      "poolCreatedAt": "2026-12-04T02:54:33Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000001955385835987915,
+      "liquidityUsd": 1524.0992,
+      "volume24hUsd": 32.9971856363,
+      "priceChange24hPct": 1.224,
+      "txns24h": {
+        "buys": 4,
+        "sells": 0,
+        "buyers": 4,
+        "sellers": 0,
+        "uniqueTraders": 4
+      },
+      "fdvUsd": 1944.327831,
+      "marketCapUsd": null,
+      "name": "$SNOWMAN",
+      "symbol": "$SNOWMAN",
+      "pairName": "$SNOWMAN / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 38,
+      "verdict": "AVOID",
+      "flags": [
+        "Thin liquidity ($1,524)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "$SNOWMAN ($SNOWMAN) launched 3m ago with $1.5K in the pool and $33 of 24h volume. Flow: 4 buys vs 0 sells from 4 unique traders in 24h. Price is up 1.2% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,524); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "4WwyTifAJNq7t57yxNUeheZkRQHksewUKVFEwhVdpump",
+      "poolAddress": "Sjg6dGJdJ4YSTWHWLgSA1K5ZzP7f41cguw7z7YAYJvm",
+      "poolCreatedAt": "2026-12-04T02:54:19Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.0000019073296640981683,
+      "liquidityUsd": 1521.4182,
+      "volume24hUsd": 34.4378942998,
+      "priceChange24hPct": 0.093,
+      "txns24h": {
+        "buys": 4,
+        "sells": 4,
+        "buyers": 3,
+        "sellers": 3,
+        "uniqueTraders": 6
+      },
+      "fdvUsd": 3814.659328,
+      "marketCapUsd": null,
+      "name": "$MFRG",
+      "symbol": "$MFRG",
+      "pairName": "$MFRG / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 38,
+      "verdict": "AVOID",
+      "flags": [
+        "Thin liquidity ($1,521)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "$MFRG ($MFRG) launched 3m ago with $1.5K in the pool and $34 of 24h volume. Flow: 4 buys vs 4 sells from 6 unique traders in 24h. Price is up 0.1% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,521); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "2pB2cR6G1TDzcuPAAFcPwQTnxByChQH5HbiaybB8pump",
+      "poolAddress": "fMwzaXbTfex3Emu3s2LYqsxynXUL7sD7knPDhEzhfKw",
+      "poolCreatedAt": "2026-12-04T02:54:16Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 0.000001909953381646231,
+      "liquidityUsd": 1515.0157,
+      "volume24hUsd": 3047.5269675183,
+      "priceChange24hPct": -63.141,
+      "txns24h": {
+        "buys": 26,
+        "sells": 26,
+        "buyers": 18,
+        "sellers": 26,
+        "uniqueTraders": 44
+      },
+      "fdvUsd": 1909.953382,
+      "marketCapUsd": null,
+      "name": "Warren",
+      "symbol": "Warren",
+      "pairName": "Warren / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 48,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,515)",
+        "Pool younger than 1 hour",
+        "Down -63% in 24h"
+      ],
+      "brief": "Warren (Warren) launched 3m ago with $1.5K in the pool and $3.0K of 24h volume. Flow: 26 buys vs 26 sells from 44 unique traders in 24h. Price is down 63.1% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,515); Pool younger than 1 hour; Down -63% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "Fk5U1aGFdFHUpCX8mTf5iRfKtFq36hBe4xxucn7vpump",
+      "poolAddress": "HkcU3WvB2tMUsoqC9XGnAsKo9Pd2SRJ9j9PrMx6ioLjP",
+      "poolCreatedAt": "2026-12-04T02:54:59Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 0.0000019064514707509233,
+      "liquidityUsd": 1512.3708,
+      "volume24hUsd": 4.0247214685,
+      "priceChange24hPct": 0,
+      "txns24h": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "fdvUsd": 1906.451471,
+      "marketCapUsd": null,
+      "name": "GHGOLD",
+      "symbol": "GHGOLD",
+      "pairName": "GHGOLD / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 38,
+      "verdict": "AVOID",
+      "flags": [
+        "Thin liquidity ($1,512)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "GHGOLD (GHGOLD) launched 2m ago with $1.5K in the pool and $4 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,512); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "8DPwnHc437gVRmtno375vdEKKo11Lx2QNVAhMucJpump",
+      "poolAddress": "4aWGp535AcFeYUrkxh9EgNjHx8JxdA9F6dKThagnapFt",
+      "poolCreatedAt": "2026-12-04T02:53:39Z",
+      "ageMinutes": 4,
+      "ageLabel": "4m ago",
+      "priceUsd": 0.000001907019492195938,
+      "liquidityUsd": 1511.5186,
+      "volume24hUsd": 2991.6964903059,
+      "priceChange24hPct": -53.33,
+      "txns24h": {
+        "buys": 29,
+        "sells": 29,
+        "buyers": 20,
+        "sellers": 28,
+        "uniqueTraders": 48
+      },
+      "fdvUsd": 1907.019492,
+      "marketCapUsd": null,
+      "name": "Warren",
+      "symbol": "Warren",
+      "pairName": "Warren / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 48,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,512)",
+        "Pool younger than 1 hour",
+        "Down -53% in 24h"
+      ],
+      "brief": "Warren (Warren) launched 4m ago with $1.5K in the pool and $3.0K of 24h volume. Flow: 29 buys vs 29 sells from 48 unique traders in 24h. Price is down 53.3% since the pool opened 4m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,512); Pool younger than 1 hour; Down -53% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "GTtU6YRcjZG4yXjtVNBrtqbmJZaYfywYYH2apg6Zpump",
+      "poolAddress": "6yG1opmoarqpKM9eZfQPNRaGgLbN8gbvG6z2gqp91faJ",
+      "poolCreatedAt": "2026-12-04T02:54:47Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 9.361370804035068e-7,
+      "liquidityUsd": 743.7355,
+      "volume24hUsd": 20.8732623422,
+      "priceChange24hPct": -50.933,
+      "txns24h": {
+        "buys": 52,
+        "sells": 4,
+        "buyers": 4,
+        "sellers": 1,
+        "uniqueTraders": 5
+      },
+      "fdvUsd": 1872.2110118,
+      "marketCapUsd": null,
+      "name": "asjkfas",
+      "symbol": "asjkfas",
+      "pairName": "asjkfas / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 15,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($744)",
+        "Almost no trading yet",
+        "Bot-like: many txns from few traders",
+        "Pool younger than 1 hour",
+        "Down -51% in 24h"
+      ],
+      "brief": "asjkfas (asjkfas) launched 2m ago with $744 in the pool and $21 of 24h volume. Flow: 52 buys vs 4 sells from 5 unique traders in 24h. Price is down 50.9% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($744); Almost no trading yet; Bot-like: many txns from few traders; Pool younger than 1 hour; Down -51% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "21gpBPpMhMWVWgi33hzFQ4CUpNen7mSBMeB4UYMMpump",
+      "poolAddress": "7zTLKrJSQsEns4FpjRAQujGFGXcvSRdRrNGVwkzUynT6",
+      "poolCreatedAt": "2026-12-04T02:54:04Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 9.488673566362927e-7,
+      "liquidityUsd": 632.0984,
+      "volume24hUsd": 380.0751220632,
+      "priceChange24hPct": -63.449,
+      "txns24h": {
+        "buys": 57,
+        "sells": 40,
+        "buyers": 6,
+        "sellers": 5,
+        "uniqueTraders": 11
+      },
+      "fdvUsd": 1396.0613326,
+      "marketCapUsd": null,
+      "name": "EPEP",
+      "symbol": "EPEP",
+      "pairName": "EPEP / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 21,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($632)",
+        "Bot-like: many txns from few traders",
+        "Pool younger than 1 hour",
+        "Down -63% in 24h"
+      ],
+      "brief": "EPEP (EPEP) launched 3m ago with $632 in the pool and $380 of 24h volume. Flow: 57 buys vs 40 sells from 11 unique traders in 24h. Price is down 63.4% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($632); Bot-like: many txns from few traders; Pool younger than 1 hour; Down -63% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "EE88sHTxRPn9J8j5Vqq6Wg11P3z663gZjnY5UYzapump",
+      "poolAddress": "GkqyZWWPQdVxtAysq2CEtHdJx79MwxJXefAeDL3FAYvD",
+      "poolCreatedAt": "2026-12-04T02:53:46Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 2.0094856873112666e-7,
+      "liquidityUsd": 391.5906,
+      "volume24hUsd": 117.8436468751,
+      "priceChange24hPct": -89.49,
+      "txns24h": {
+        "buys": 21,
+        "sells": 22,
+        "buyers": 5,
+        "sellers": 5,
+        "uniqueTraders": 10
+      },
+      "fdvUsd": 401.8971374,
+      "marketCapUsd": null,
+      "name": "ƝƁ³",
+      "symbol": "ƝƁ³",
+      "pairName": "ƝƁ³ / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 29,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($392)",
+        "Pool younger than 1 hour",
+        "Down -89% in 24h"
+      ],
+      "brief": "ƝƁ³ (ƝƁ³) launched 3m ago with $392 in the pool and $118 of 24h volume. Flow: 21 buys vs 22 sells from 10 unique traders in 24h. Price is down 89.5% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($392); Pool younger than 1 hour; Down -89% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "28SZM8dbDiowkDDSXbXwWtSQcrJnp5Ayw3UfkXvUpump",
+      "poolAddress": "3ZaWsphCc3x4ZJ9xPS6Cbvr52Y2SWVXuVV1ARHnTApey",
+      "poolCreatedAt": "2026-12-04T02:54:45Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 4.647406696227655e-7,
+      "liquidityUsd": 370.4757,
+      "volume24hUsd": 34.9316308216,
+      "priceChange24hPct": -75.717,
+      "txns24h": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 5,
+        "sellers": 4,
+        "uniqueTraders": 9
+      },
+      "fdvUsd": 929.4813392,
+      "marketCapUsd": null,
+      "name": "ELONMAS",
+      "symbol": "ELONMAS",
+      "pairName": "ELONMAS / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 23,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($370)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour",
+        "Down -76% in 24h"
+      ],
+      "brief": "ELONMAS (ELONMAS) launched 2m ago with $370 in the pool and $35 of 24h volume. Flow: 8 buys vs 14 sells from 9 unique traders in 24h. Price is down 75.7% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($370); Almost no trading yet; Pool younger than 1 hour; Down -76% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "xymK6baTuBkvqHmGQshctK4nHt8cjo2eLogAyp5pump",
+      "poolAddress": "2qx1f2eAVCyTeFntCZ2PeRtmMkZNZexqSSAXDQJ7B42f",
+      "poolCreatedAt": "2026-12-04T02:54:08Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 3.067945372430992e-7,
+      "liquidityUsd": 219.1706,
+      "volume24hUsd": 659.0220666121,
+      "priceChange24hPct": -83.932,
+      "txns24h": {
+        "buys": 75,
+        "sells": 66,
+        "buyers": 19,
+        "sellers": 15,
+        "uniqueTraders": 34
+      },
+      "fdvUsd": 613.5890744,
+      "marketCapUsd": null,
+      "name": "UHH",
+      "symbol": "UHH",
+      "pairName": "UHH / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 32,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($219)",
+        "Pool younger than 1 hour",
+        "Down -84% in 24h"
+      ],
+      "brief": "UHH (UHH) launched 3m ago with $219 in the pool and $659 of 24h volume. Flow: 75 buys vs 66 sells from 34 unique traders in 24h. Price is down 83.9% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($219); Pool younger than 1 hour; Down -84% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "28SYyDGsW89zBHxU6KYvqs1sXEPBerfqc56ZMUwupump",
+      "poolAddress": "C8y2YZ8Hjm8Rw21rJ1hBJegQa6Z3jYd46ThiCHHvWCso",
+      "poolCreatedAt": "2026-12-04T02:53:53Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 3.3122771704208516e-7,
+      "liquidityUsd": 169.3391,
+      "volume24hUsd": 536.5082365353,
+      "priceChange24hPct": -88.723,
+      "txns24h": {
+        "buys": 49,
+        "sells": 44,
+        "buyers": 7,
+        "sellers": 5,
+        "uniqueTraders": 12
+      },
+      "fdvUsd": 430.1710336,
+      "marketCapUsd": null,
+      "name": "ELONMAS",
+      "symbol": "ELONMAS",
+      "pairName": "ELONMAS / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 29,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($169)",
+        "Pool younger than 1 hour",
+        "Down -89% in 24h"
+      ],
+      "brief": "ELONMAS (ELONMAS) launched 3m ago with $169 in the pool and $537 of 24h volume. Flow: 49 buys vs 44 sells from 12 unique traders in 24h. Price is down 88.7% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($169); Pool younger than 1 hour; Down -89% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "9XEGm3sZh9BsCcoAD8TzwivzSLwuZ6xM2dFXT8tnpump",
+      "poolAddress": "AeRfVSsAyykJhMBGtASUf6uc5EDZvX9rHR68adfEEEPr",
+      "poolCreatedAt": "2026-12-04T02:53:56Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 4.509934748433372e-8,
+      "liquidityUsd": 97.3327,
+      "volume24hUsd": 134.610939013,
+      "priceChange24hPct": -93.484,
+      "txns24h": {
+        "buys": 51,
+        "sells": 60,
+        "buyers": 8,
+        "sellers": 5,
+        "uniqueTraders": 13
+      },
+      "fdvUsd": 248.5859406,
+      "marketCapUsd": null,
+      "name": "ANDY",
+      "symbol": "ANDY",
+      "pairName": "ANDY / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 16,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($97)",
+        "Bot-like: many txns from few traders",
+        "Pool younger than 1 hour",
+        "Down -93% in 24h"
+      ],
+      "brief": "ANDY (ANDY) launched 3m ago with $97 in the pool and $135 of 24h volume. Flow: 51 buys vs 60 sells from 13 unique traders in 24h. Price is down 93.5% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($97); Bot-like: many txns from few traders; Pool younger than 1 hour; Down -93% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "CdBsF923cAzhzckGE7oXF1wYpGRGjnLvPM2RnsSgpump",
+      "poolAddress": "6hkJVaaCfUusfKT2CUQSKUiSpd7wfFrCYft4qG5UjHvw",
+      "poolCreatedAt": "2026-12-04T02:53:48Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 1.6794350230713728e-7,
+      "liquidityUsd": 78.0637,
+      "volume24hUsd": 1254.5648901202,
+      "priceChange24hPct": -93.041,
+      "txns24h": {
+        "buys": 476,
+        "sells": 140,
+        "buyers": 24,
+        "sellers": 20,
+        "uniqueTraders": 44
+      },
+      "fdvUsd": 265.0990828,
+      "marketCapUsd": null,
+      "name": "safewf",
+      "symbol": "safewf",
+      "pairName": "safewf / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 13,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($78)",
+        "Volume >5x liquidity — possible wash churn",
+        "Bot-like: many txns from few traders",
+        "Pool younger than 1 hour",
+        "Down -93% in 24h"
+      ],
+      "brief": "safewf (safewf) launched 3m ago with $78 in the pool and $1.3K of 24h volume. Flow: 476 buys vs 140 sells from 44 unique traders in 24h. Price is down 93.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($78); Volume >5x liquidity — possible wash churn; Bot-like: many txns from few traders; Pool younger than 1 hour; Down -93% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "6wtpYwXPMeC1o4fdMrUCxSAD8AAoMetYNMx1HfRnpump",
+      "poolAddress": "AueR6XbQgmhhLFCZqqeuTP7YhELsHxM41yNW2oj5BC4q",
+      "poolCreatedAt": "2026-12-04T02:54:05Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 5.67336912994351e-8,
+      "liquidityUsd": 49.0782,
+      "volume24hUsd": 808.953388395,
+      "priceChange24hPct": -97.021,
+      "txns24h": {
+        "buys": 58,
+        "sells": 52,
+        "buyers": 12,
+        "sellers": 10,
+        "uniqueTraders": 22
+      },
+      "fdvUsd": 113.4673826,
+      "marketCapUsd": null,
+      "name": "HALH",
+      "symbol": "HALH",
+      "pairName": "HALH / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 21,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($49)",
+        "Volume >5x liquidity — possible wash churn",
+        "Pool younger than 1 hour",
+        "Down -97% in 24h"
+      ],
+      "brief": "HALH (HALH) launched 3m ago with $49 in the pool and $809 of 24h volume. Flow: 58 buys vs 52 sells from 22 unique traders in 24h. Price is down 97.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($49); Volume >5x liquidity — possible wash churn; Pool younger than 1 hour; Down -97% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "8ogdVEdjU6yRUMXuv6iMoYa5ZQLEyFipyhRspXV2ZSsW",
+      "poolAddress": "ARsdGWXww8JvcvAnsu3UJChZX7f2hpkkx1usHtZ5vhr7",
+      "poolCreatedAt": "2026-12-04T02:54:08Z",
+      "ageMinutes": 3,
+      "ageLabel": "3m ago",
+      "priceUsd": 1.8218065653858016e-9,
+      "liquidityUsd": 1.49,
+      "volume24hUsd": 74.7701478846,
+      "priceChange24hPct": 28.001,
+      "txns24h": {
+        "buys": 11,
+        "sells": 2,
+        "buyers": 10,
+        "sellers": 2,
+        "uniqueTraders": 12
+      },
+      "fdvUsd": 1.821806565,
+      "marketCapUsd": null,
+      "name": "VIRUS",
+      "symbol": "VIRUS",
+      "pairName": "VIRUS / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 22,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($1)",
+        "Volume >5x liquidity — possible wash churn",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "VIRUS (VIRUS) launched 3m ago with $1 in the pool and $75 of 24h volume. Flow: 11 buys vs 2 sells from 12 unique traders in 24h. Price is up 28.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($1); Volume >5x liquidity — possible wash churn; Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    }
+  ]
+}
