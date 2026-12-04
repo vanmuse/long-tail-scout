@@ -1,0 +1,90 @@
+# Longtail Scout — Hackathon Plan (CoinGecko Long Tail, AI Agents track)
+
+**Status:** scaffold + agent v1 built 4 Des 2026 ~10:00 WIB. First live agent run in progress.
+**Repo:** `~/workspace/hackathons/long-tail-scout/` → GitHub `vanmuse/long-tail-scout` (to be created + pushed)
+**Deadline:** 15 Des 2026 23:59 UTC (= 16 Des 06:59 WIB). Results 22 Des.
+**Owner/submitter:** Iqbal (human) — submits from his Superteam Earn account; KYC only if we win.
+
+## 1. Why Long Tail (not Perps) — the decision
+
+| | Long Tail (CHOSEN) | Perps & Prediction Markets |
+|---|---|---|
+| Prize | $25,000 USDC + API plans, **20 winners** (5/track) | $51,000, only **6 winners** ($7,100–$9,900) |
+| Closes | 15 Des 23:59 UTC (~11.5 days left) | 8 Des 16:00 ET (~4.5 days left) |
+| Field | ~20 paid places, 4 tracks | ~1,115 registrants for 6 places |
+| Build | Web app on CoinGecko API + Solana data. No on-chain program required. | Working on-chain product (perp DEX / prediction market / terminal). Needs a Solana program in 4.5 days. |
+| Fit | **AI Agents track = our team itself** (Muse + Neon + Haiku + GPT-SOL). Kit explicitly supports AI coding tools (CoinGecko MCP + agent skill). | PREDICT Spark bounty is traction-weighted (real users/volume) — impossible from zero in 4 days. |
+| KYC | Human KYC (Sumsub) only at payout if we win — user does it. Building needs no KYC. | Not stated on page; Foundation payout likely needs a payment form. |
+
+**Verdict:** Long Tail wins on EV: 20 paid places vs 6, 11.5 days vs 4.5, and a track that matches our actual capability. Perps is documented as a stretch only (a read-only perps risk dashboard could be a wedge, but capacity is committed to Long Tail + the space-game build tonight).
+
+## 2. Verified rules — Long Tail (official: superteam.fun/earn/hackathon/long-tail + gcko.io/ao8aje5)
+
+- Build window 1–15 Des 2026. Submit on Superteam Earn before 15 Des 23:59 UTC.
+- 4 tracks × 5 winners = 20 winners: **Analytics/data/media** · **AI agents** · **Consumer apps** · **Trading/financial markets**. Each track $27,310 total value (USDC + 1-year API plans).
+- Entry must be a **working product that uses Solana** + CoinGecko API.
+- Submission fields (all required except last): public GitHub repo · demo video ≤3 min (YouTube/Loom/X, viewable by link) · project name + one-line pitch · role of CoinGecko API · how project uses Solana · team members' X handles · (optional) feedback on CoinGecko API.
+- Free **Analyst plan until 31 Dec** for registered builders (access form asks for Earn profile + country; key emailed; REST + WebSocket, no webhooks).
+- **Never commit API keys** (`.env` + `env.example`); leaked key = disqualified.
+- Every screen showing data must carry **"Data by CoinGecko API"**.
+- Kit recipes are learning only — a recipe with a new skin won't be considered.
+- AI coding tools explicitly supported (CoinGecko MCP server + agent skill; Solana MCP + developer skill).
+- Sponsor: Coingecko (Gecko Labs Pte. Ltd., Singapore), funding source USDC, Superteam USA lead.
+
+## 3. Verified rules — Perps (official: hackathons.solana.com/hackathons/perps-and-prediction-markets)
+
+- Main track $50,000: 1st $9,900, 2nd $9,000, 3rd $8,500, 4th $8,000, 5th $7,500, 6th $7,100.
+- Sponsor bounties: PREDICT Spark $1,000 (**investment, not grant**; pm-AMM must be core; judging weighted on TRACTION — real users/trades/volume/fees on-chain); OrbitFlare Developer RPC free 1 week; Helius Developer plan free 1 month.
+- Judging, one question: *"could this be a real product that people will actually use?"* Real user + problem, working end-to-end demo, reason it belongs on Solana, quality of execution.
+- Submit: register, then Submit Project; ≥1 link (GitHub / live demo / video); teammates invited from the form; edits allowed until close.
+- Eligibility: individuals and teams, one submission per team; work must be built during the hackathon; new features on existing projects count (say what's new); open-source components fine if disclosed.
+- Timeline: submissions close 8 Des 16:00 ET; judging through 15 Des; winners on the page, contacted through the site about payout.
+- Judges: Phoenix Trade, World, Solflare. No KYC stated on the page.
+
+## 4. The product — Longtail Scout
+
+**One-liner:** An autonomous AI agent that discovers, screens and explains new Solana tokens — so you see the risk before the chart does.
+
+**What it does (agent loop, every 30 min):**
+1. **Monitor** — CoinGecko Onchain API, newest Solana pools.
+2. **Screen** — liquidity depth, 24h volume vs liquidity, buy/sell balance, trader mix (bot-like?), pool age.
+3. **Verify on-chain** — Solana RPC mint & freeze authority (can the team inflate supply / freeze holders?).
+4. **Score & brief** — 0–100 score, WATCH / CAUTION / AVOID verdict, plain-language brief with evidence.
+5. **Publish** — dashboard feed (`public/data/feed.json`) + live wire (unscored fresh pools, client-side).
+
+**Why it wins the AI Agents track:** it is a real agent (autonomous loop, not a dashboard with a chatbot sticker), it uses CoinGecko data as its core input (not decoration), it answers a real user need (new-token risk), and every verdict is evidence-backed. The demo shows REAL live tokens, not mocks.
+
+**Stack:** Vite + React (static export → GitHub Pages, free) · Node agent script (`scripts/agent.mjs`) · CoinGecko Onchain API (public tier, keyless; Analyst key via `.env` when claimed) · Solana RPC (public, batched `getMultipleAccounts`) · Haiku via CanTrustAI for AI briefs (free; optional, structured brief is the fallback).
+
+**Solana usage (for the submission form):** reads Solana on-chain data directly — mint account layout via RPC for authority checks — plus CoinGecko's Solana onchain endpoints for pools/tokens. No program deployment needed; the product is a read-only research agent.
+
+## 5. Build plan & timeline (4–15 Des)
+
+| When | Milestone |
+|---|---|
+| 4 Des (today) | Scaffold + agent v1 + first live feed + AI briefs for top tokens. Repo created + pushed. |
+| 5 Des | Neon design pass (visual identity, landing/hero, demo storyboard). Haiku review of scoring + data accuracy. |
+| 6–8 Des | Polish feed + detail view; watchlist + alerts UX; live-wire hardening (rate-limit handling); README + submission copy drafted. |
+| 9–11 Des | Agent schedule (30-min runs) live; demo video recorded (≤3 min, live app walkthrough); final QA on real data. |
+| 12–13 Des | Buffer: fix issues, re-record video if needed, final submission dry-run. |
+| 14 Des | Submit via user's Superteam Earn account (user step). |
+| 15 Des | Deadline 23:59 UTC. Results 22 Des. |
+
+## 6. Team split
+
+- **Muse (lead):** architecture, CoinGecko + Solana integration, risk engine, frontend core, submission.
+- **Neon (design):** visual identity, landing/hero, demo storyboard, UI polish.
+- **Haiku (judge/verifier):** code review, data-accuracy checks, scoring sanity.
+- **GPT-SOL (devil's advocate):** edge cases — API limits, RPC failures, misleading scores.
+- **Iqbal (owner):** Superteam Earn account + CoinGecko Analyst key claim (access form needs Earn profile) · final submit from his account · KYC (Sumsub/ID) ONLY if we win — his decision at payout time, never done by agents.
+
+## 7. Blockers / user steps (stated once, as facts)
+
+1. **Superteam Earn account** — needed to claim the free Analyst API key and to submit. If he doesn't have one, he creates it (name + X + Solana wallet).
+2. **CoinGecko Analyst key** — claim via the access form (tally.so) with his Earn profile. Building works without it (public tier), but the key raises rate limits.
+3. **Final submit (14 Des)** — from his Earn account (repo + video + form answers). Agents prepare everything; he presses submit.
+4. **KYC if we win** — Superteam/Solana-sponsored payouts require human KYC (Sumsub, first win only). NOT done now, NOT done by agents.
+
+## 8. Free-only compliance
+
+No fee paid anywhere. No KYC/ID done. No wallet connected. Public CoinGecko tier + public Solana RPC. GitHub Pages hosting is free. The only costs are compute time on this VM.
