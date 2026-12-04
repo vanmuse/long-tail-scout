@@ -1,7 +1,7 @@
 # Longtail Scout — Hackathon Plan (CoinGecko Long Tail, AI Agents track)
 
-**Status:** scaffold + agent v1 built 4 Des 2026 ~10:00 WIB. First live agent run in progress.
-**Repo:** `~/workspace/hackathons/long-tail-scout/` → GitHub `vanmuse/long-tail-scout` (to be created + pushed)
+**Status:** v0.1 SHIPPED 4 Des 2026 ~11:00 WIB. Live demo: https://vanmuse.github.io/long-tail-scout/
+**Repo:** https://github.com/vanmuse/long-tail-scout (commit `4ef8938`, branch master; demo on `gh-pages`)
 **Deadline:** 15 Des 2026 23:59 UTC (= 16 Des 06:59 WIB). Results 22 Des.
 **Owner/submitter:** Iqbal (human) — submits from his Superteam Earn account; KYC only if we win.
 
@@ -88,3 +88,15 @@
 ## 8. Free-only compliance
 
 No fee paid anywhere. No KYC/ID done. No wallet connected. Public CoinGecko tier + public Solana RPC. GitHub Pages hosting is free. The only costs are compute time on this VM.
+
+## 9. Progress log — 4 Des 2026 (sesi riset + build, ~09:41–11:10 WIB)
+
+- **Riset selesai, aturan terverifikasi dari halaman resmi** (Superteam Earn JSON + Builder Kit + hackathons.solana.com + 2 artikel): Long Tail 4 track × 5 pemenang, submit = repo publik + video ≤3 mnt + 7 field form; Perps 6 pemenang + 2 sponsor bounty.
+- **Keputusan: Long Tail, track AI Agents.** Alasan di §1. Perps tidak dibangun (4,5 hari, butuh program on-chain, 6 pemenang vs ~1.115 pendaftar, bounty Spark butuh traksi nyata).
+- **Produk dibangun: Longtail Scout v0.1** — scaffold Vite+React, agen `scripts/agent.mjs`, brief AI `scripts/briefs.mjs`, dashboard + live wire + watchlist.
+- **Data nyata terverifikasi:** agen jalan 3× (run pertama 316 dtk karena enrichment 401 + rate-limit; setelah perbaikan 8–45 dtk). Feed terakhir: 40 pool dipindai, 28 token disaring — 2 WATCH (BOB 65, PJ.2.1 65), 13 CAUTION, 13 AVOID. Cek otoritas mint/freeze via Solana RPC jalan untuk semua token.
+- **Temuan penting:**
+  - Endpoint per-token CoinGecko (`/onchain/.../tokens/:address`) 401 di tier publik — enrichment hanya jalan kalau ada API key. `new_pools` gratis tanpa key. Tier publik juga flaky (401 sesekali = kuota habis) — agen kini retry 3× dengan backoff dan tidak pernah menimpa feed bagus saat gagal.
+  - **CanTrustAI HABIS (4 Des):** semua model (termasuk Haiku 5.5 "gratis") mengembalikan HTTP 500 "Insufficient credits" — saldo key 'Muse' habis. Jangan isi ulang tanpa persetujuan user. Brief AI pindah ke **ZenMux GLM-5.4 (jalan, ~$0,001/brief)** — 5 brief AI sudah tertulis di feed dan kualitasnya bagus (berbasis bukti, tanpa prediksi harga).
+- **Repo + demo live:** https://github.com/vanmuse/long-tail-scout (commit `4ef8938`) · demo https://vanmuse.github.io/long-tail-scout/ (HTTP 200, feed.json live).
+- **Belum:** desain Neon (identitas visual + storyboard demo) · video demo ≤3 mnt · submit (14 Des, langkah user) · klaim kunci Analyst CoinGecko (butuh akun Earn user).
