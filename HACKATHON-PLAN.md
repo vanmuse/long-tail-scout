@@ -100,3 +100,8 @@ No fee paid anywhere. No KYC/ID done. No wallet connected. Public CoinGecko tier
   - **CanTrustAI HABIS (4 Des):** semua model (termasuk Haiku 5.5 "gratis") mengembalikan HTTP 500 "Insufficient credits" — saldo key 'Muse' habis. Jangan isi ulang tanpa persetujuan user. Brief AI pindah ke **ZenMux GLM-5.4 (jalan, ~$0,001/brief)** — 5 brief AI sudah tertulis di feed dan kualitasnya bagus (berbasis bukti, tanpa prediksi harga).
 - **Repo + demo live:** https://github.com/vanmuse/long-tail-scout (commit `4ef8938`) · demo https://vanmuse.github.io/long-tail-scout/ (HTTP 200, feed.json live).
 - **Belum:** desain Neon (identitas visual + storyboard demo) · video demo ≤3 mnt · submit (14 Des, langkah user) · klaim kunci Analyst CoinGecko (butuh akun Earn user).
+
+## Deploy (catatan 8 Des 2026)
+- Demo live di-deploy dari branch **`gh-pages`**, BUKAN dari `master`. Push ke `master` saja tidak mengubah demo.
+- Tiap feed baru: commit `public/data/feed.json` ke `master`, lalu copy file yang sama ke `data/feed.json` di worktree `gh-pages` dan push `HEAD:gh-pages` (commit sebagai `vanmuse <vanmuseorigin@gmail.com>`, sama seperti deploy sebelumnya). Pages build otomatis jalan (~1 mnt).
+- Feed 8 Des 08:25 WIB sudah live: 40 pool, 25 token, 1 WATCH (THUS 71). Caveat: Solana RPC tidak terjangkau dari VM saat run ini — mint/freeze authority "unknown" untuk semua 25 token; cek ulang dari RPC yang jalan sebelum rekam video demo 9–11 Des.
