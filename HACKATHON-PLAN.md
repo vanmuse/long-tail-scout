@@ -105,3 +105,10 @@ No fee paid anywhere. No KYC/ID done. No wallet connected. Public CoinGecko tier
 - Demo live di-deploy dari branch **`gh-pages`**, BUKAN dari `master`. Push ke `master` saja tidak mengubah demo.
 - Tiap feed baru: commit `public/data/feed.json` ke `master`, lalu copy file yang sama ke `data/feed.json` di worktree `gh-pages` dan push `HEAD:gh-pages` (commit sebagai `vanmuse <vanmuseorigin@gmail.com>`, sama seperti deploy sebelumnya). Pages build otomatis jalan (~1 mnt).
 - Feed 8 Des 08:25 WIB sudah live: 40 pool, 25 token, 1 WATCH (THUS 71). Caveat: Solana RPC tidak terjangkau dari VM saat run ini — mint/freeze authority "unknown" untuk semua 25 token; cek ulang dari RPC yang jalan sebelum rekam video demo 9–11 Des.
+
+## 10. Progress log — 10 Des 2026 (refresh feed, ~11:31 WIB)
+
+- **Feed segar 10 Des 11:31 WIB sudah LIVE di demo** (https://vanmuse.github.io/long-tail-scout/): 40 pool dipindai, **40 token** disaring — **2 WATCH (ONEPIECE 71, 梁杰财 71)**, 18 CAUTION, 20 AVOID. Run agen 15 detik, tanpa API key (tier publik, enrichment per-token tetap skip 401).
+- **Authority TERISI PENUH — caveat 8 Des teratasi.** RPC default `api.mainnet-beta.solana.com` kini terjangkau dari VM (getHealth ok; publicnode juga ok, Ankr publik butuh key — tidak dipakai). 39/40 token mint+freeze renounced; 1 token mint+freeze masih aktif. **0 token "unknown".** Demo siap direkam besok (11 Des) tanpa data basi.
+- **Deploy:** master `752e68a` (feed.json) + gh-pages `e382228` (data/feed.json), commit sebagai vanmuse. Worktree gh-pages lokal sempat hilang — dibuat ulang sementara di /tmp lalu dihapus setelah push. Verifikasi live: `data/feed.json` di GitHub Pages sudah menampilkan feed 10 Des 04:31 UTC.
+- **Sisa menuju submit 14 Des:** video demo ≤3 mnt (rekam 11 Des, script di DEMO-VIDEO-SCRIPT.md) · akun Earn + kunci Analyst CoinGecko (langkah user, belum ada) · submit dari akun Earn user.
