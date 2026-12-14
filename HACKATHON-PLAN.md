@@ -121,3 +121,26 @@ No fee paid anywhere. No KYC/ID done. No wallet connected. Public CoinGecko tier
 - **Lead WATCH BERGANTI dari 10 Des** (ONEPIECE 71, 梁杰财 71 → HNDL 71, POF 65). **DEMO-VIDEO-SCRIPT.md sudah di-update ke angka baru:** Scene 3 = HNDL (liq $65.9K, vol $11.7K, 34 buys vs 9 sells, 24 traders, +10.3%, flag pool <1 jam); Scene 4 = speedrun AVOID 24 (−93.3%, liq $374), Ak AVOID 23 (−79.3%), MOONCAT CAUTION 59; verified-facts + checklist diperbarui. Narasi kini cocok dengan layar.
 - **Deploy:** master `0ae09d1` (feed.json) + gh-pages `385e477` (data/feed.json), commit sebagai vanmuse. Worktree gh-pages sementara di /tmp, dihapus setelah push. Verifikasi live: `data/feed.json` di GitHub Pages menampilkan feed 11 Des 01:06 UTC.
 - **Video siap direkam hari ini (11 Des)** dari script yang sudah diperbarui. **Sisa menuju submit 14 Des:** video demo ≤3 mnt (rekam 11 Des) · akun Earn + kunci Analyst CoinGecko (langkah user, belum ada) · submit dari akun Earn user.
+
+## 12. Progress log — 14 Des 2026 (submit day, feed refresh ~09:50 WIB)
+
+- **Feed segar 14 Des 09:50 WIB** (generatedAt 2026-12-14T02:50:21Z):
+  **20 pool, 18 token — 0 WATCH, 7 CAUTION, 11 AVOID.** Top score DREAM
+  CAUTION 56 (liq $5.3K, vol ~$1); best flow RIEMANN CAUTION 53 (liq $4.2K,
+  vol $1.9K, 15 buys vs 2 sells, 17 traders, +63.6%). Authority terisi
+  18/18, semua renounced, 0 "unknown".
+- **Kenapa 20 pool, bukan 40:** CoinGecko tier publik mengembalikan 401 di
+  `new_pools?page=2` di SEMUA percobaan pagi ini (09:20–10:03 WIB, termasuk
+  retry backoff panjang 90–360 dtk dan jeda idle 10 mnt); page 1 berhasil.
+  Run 2-halaman yang gagal tidak menimpa feed (diverifikasi). Feed terbit =
+  run page-1 yang berhasil. Belum ada API key (klaim Analyst butuh profil
+  Earn) — ini keadaan jujur tier publik, dicatat juga di feedback field
+  submission pack. Narasi demo memakai headline jujur: tidak ada yang lolos
+  WATCH run ini — agen tidak mengarang sinyal beli.
+- **DEMO-VIDEO-SCRIPT.md + SUBMISSION-PACK.md diperbarui** ke angka 14 Des;
+  angka basi 11 Des (HNDL/POF) sudah dibuang dari keduanya. Rekam hari ini
+  dari feed ini; jangan re-run agen sebelum rekam.
+- **Sisa (langkah user):** rekam video ≤3 mnt dari script baru + upload
+  (YouTube/Loom/X, viewable by link) · akun Superteam Earn sendiri untuk
+  submit hari ini · klaim kunci Analyst CoinGecko via access form (gratis
+  s.d. 31 Des). Deadline keras 15 Des 23:59 UTC = 16 Des 06:59 WIB.

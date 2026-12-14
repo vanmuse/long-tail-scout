@@ -1,213 +1,107 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T01:06:34.223Z",
+    "generatedAt": "2026-12-14T02:50:21.305Z",
     "source": "CoinGecko Onchain API (public tier) + Solana RPC",
     "agent": "longtail-scout/0.1.0",
     "network": "solana",
-    "poolsScanned": 40,
-    "tokensScreened": 27,
+    "poolsScanned": 20,
+    "tokensScreened": 18,
     "attribution": "Data by CoinGecko API"
   },
   "tokens": [
     {
-      "mint": "G6Gas69GuXhD5UQdZTDNhBFnmvvtsSmiSWiUoQRNDfT",
-      "poolAddress": "GBdTHCB8f3tqczGtvCXGAYwg8hJvVxc4LoKVd2a7ikTM",
-      "poolCreatedAt": "2026-12-11T01:04:18Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.00003578860112811933,
-      "liquidityUsd": 65877.9169,
-      "volume24hUsd": 11657.6775804345,
-      "priceChange24hPct": 10.264,
+      "mint": "ADmLgNmjoa6SZvdF94JPMv76rsbzbZrrowDJQmFgsruM",
+      "poolAddress": "4EVpNkiY7zSvkQCpvj5emG6Zc4AHz6uVmTwnTcsiAacp",
+      "poolCreatedAt": "2026-12-14T02:49:13Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.000005623325515108655,
+      "liquidityUsd": 5265.6916,
+      "volume24hUsd": 1.0836657434,
+      "priceChange24hPct": 0.092,
       "txns24h": {
-        "buys": 34,
-        "sells": 9,
-        "buyers": 18,
-        "sellers": 6,
-        "uniqueTraders": 24
+        "buys": 5,
+        "sells": 1,
+        "buyers": 4,
+        "sellers": 1,
+        "uniqueTraders": 5
       },
-      "fdvUsd": 35788.60113,
+      "fdvUsd": 5654.389376,
       "marketCapUsd": null,
-      "name": "HNDL",
-      "symbol": "HNDL",
-      "pairName": "HNDL / SOL",
+      "name": "DREAM",
+      "symbol": "DREAM",
+      "pairName": "DREAM / SOL",
       "authority": {
         "mintAuthority": false,
         "freezeAuthority": false,
         "unknown": false
       },
-      "score": 71,
-      "verdict": "WATCH",
-      "flags": [
-        "Pool younger than 1 hour"
-      ],
-      "brief": "HNDL (HNDL) launched 2m ago with $65.9K in the pool and $11.7K of 24h volume. Flow: 34 buys vs 9 sells from 24 unique traders in 24h. Price is up 10.3% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "BF6QZd1yM5RYVCkgqBpWzaNZemrcU3vnNWVx63WhETCH",
-      "poolAddress": "3J8QzZoqdMcPd3nTHpDSAG3nxR1GFSR21JiKEa8PTy5G",
-      "poolCreatedAt": "2026-12-11T01:04:10Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.000027080648033333736,
-      "liquidityUsd": 10206.2128735441,
-      "volume24hUsd": 947.6127835131,
-      "priceChange24hPct": 21.874,
-      "txns24h": {
-        "buys": 8,
-        "sells": 15,
-        "buyers": 7,
-        "sellers": 11,
-        "uniqueTraders": 18
-      },
-      "fdvUsd": 27080.64803,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / WBTC",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 59,
+      "score": 56,
       "verdict": "CAUTION",
       "flags": [
         "Pool younger than 1 hour"
       ],
-      "brief": "MOONCAT (MOONCAT) launched 2m ago with $10.2K in the pool and $948 of 24h volume. Flow: 8 buys vs 15 sells from 18 unique traders in 24h. Price is up 21.9% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
+      "brief": "DREAM (DREAM) launched 1m ago with $5.3K in the pool and $1 of 24h volume. Flow: 5 buys vs 1 sells from 5 unique traders in 24h. Price is up 0.1% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
       "aiBrief": null
     },
     {
-      "mint": "H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump",
-      "poolAddress": "5YXU4Y91hZBi96XT55adc4SCbJVDBY5uxPTKJGjZmCof",
-      "poolCreatedAt": "2026-12-11T01:03:59Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.000015657454241701622,
-      "liquidityUsd": 7939.0733,
-      "volume24hUsd": 11605.149461545,
-      "priceChange24hPct": 37.477,
+      "mint": "HppjgEnsVgCVrtmEGP1ZBPaytqrjVb3Cj3iXnmzYJKAv",
+      "poolAddress": "BzFEYpAChtpXMgQHQUc9DMEHhwEk5ZQa6H7PoyqSr2YV",
+      "poolCreatedAt": "2026-12-14T02:49:08Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.000007114011087704494,
+      "liquidityUsd": 4183.5039,
+      "volume24hUsd": 1905.7735777635,
+      "priceChange24hPct": 63.572,
       "txns24h": {
-        "buys": 58,
-        "sells": 21,
-        "buyers": 47,
-        "sellers": 14,
-        "uniqueTraders": 61
+        "buys": 15,
+        "sells": 2,
+        "buyers": 15,
+        "sellers": 2,
+        "uniqueTraders": 17
       },
-      "fdvUsd": 15967.61778,
+      "fdvUsd": 5558.005927,
       "marketCapUsd": null,
-      "name": "POF",
-      "symbol": "POF",
-      "pairName": "POF / USDC",
+      "name": "RIEMANN",
+      "symbol": "RIEMANN",
+      "pairName": "RIEMANN / OPENAI",
       "authority": {
         "mintAuthority": false,
         "freezeAuthority": false,
         "unknown": false
       },
-      "score": 65,
-      "verdict": "WATCH",
-      "flags": [
-        "Pool younger than 1 hour"
-      ],
-      "brief": "POF (POF) launched 3m ago with $7.9K in the pool and $11.6K of 24h volume. Flow: 58 buys vs 21 sells from 61 unique traders in 24h. Price is up 37.5% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "6zpoxSNQpZcMAXSko4xZbZMB5KbHUKFrrrrGiXVppump",
-      "poolAddress": "A3ARiAzd8QYWghu19iKZzE6okyWVDHK9GhKbfTcsFawH",
-      "poolCreatedAt": "2026-12-11T01:04:16Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.00000405905089687097,
-      "liquidityUsd": 3160.5205,
-      "volume24hUsd": 211.3842410398,
-      "priceChange24hPct": 145.111,
-      "txns24h": {
-        "buys": 19,
-        "sells": 13,
-        "buyers": 10,
-        "sellers": 9,
-        "uniqueTraders": 19
-      },
-      "fdvUsd": 8118.101794,
-      "marketCapUsd": null,
-      "name": "Imag",
-      "symbol": "Imag",
-      "pairName": "Imag / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 47,
+      "score": 53,
       "verdict": "CAUTION",
       "flags": [
-        "Thin liquidity ($3,161)",
+        "Thin liquidity ($4,184)",
         "Pool younger than 1 hour"
       ],
-      "brief": "Imag (Imag) launched 2m ago with $3.2K in the pool and $211 of 24h volume. Flow: 19 buys vs 13 sells from 19 unique traders in 24h. Price is up 145.1% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($3,161); Pool younger than 1 hour.",
+      "brief": "RIEMANN (RIEMANN) launched 1m ago with $4.2K in the pool and $1.9K of 24h volume. Flow: 15 buys vs 2 sells from 17 unique traders in 24h. Price is up 63.6% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($4,184); Pool younger than 1 hour.",
       "aiBrief": null
     },
     {
-      "mint": "Bxoz1t4dGuNsLcTv1RCzQeEiR4xSby9QqMqitgfmbonk",
-      "poolAddress": "66hJGgeCFjBnpxWbdCDjyP1sXqW4FVXgUNpYAZ5Wmgpr",
-      "poolCreatedAt": "2026-12-11T01:03:42Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.000002671030460560497,
-      "liquidityUsd": 2673.267,
-      "volume24hUsd": 932.666344014,
-      "priceChange24hPct": -0.43,
+      "mint": "6Eet7TKXKEF3VGg1sEyFyNUbYu1W1akBHZDgNDvwpump",
+      "poolAddress": "HqxJjsPPhrEjGwQ2YwdgJXhWYJGhfYWy78WJgVKALYMy",
+      "poolCreatedAt": "2026-12-14T02:48:51Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.000003990823367373654,
+      "liquidityUsd": 3153.6049,
+      "volume24hUsd": 24.8852344921,
+      "priceChange24hPct": 145.574,
       "txns24h": {
-        "buys": 3,
-        "sells": 4,
-        "buyers": 3,
-        "sellers": 3,
-        "uniqueTraders": 6
+        "buys": 12,
+        "sells": 8,
+        "buyers": 4,
+        "sellers": 4,
+        "uniqueTraders": 8
       },
-      "fdvUsd": 2671.030461,
+      "fdvUsd": 7981.672624,
       "marketCapUsd": null,
-      "name": "Mooncat",
-      "symbol": "Mooncat",
-      "pairName": "Mooncat / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 44,
-      "verdict": "CAUTION",
-      "flags": [
-        "Thin liquidity ($2,673)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "Mooncat (Mooncat) launched 3m ago with $2.7K in the pool and $933 of 24h volume. Flow: 3 buys vs 4 sells from 6 unique traders in 24h. Price is down 0.4% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($2,673); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "BtLrtAmjbqZJwwCpepXF5znX5EZpq9CrepBHy3Ewz5Nx",
-      "poolAddress": "5rDnXVqdbkxRVoDHAMQqrpRAiWTFJF9HRkdXstMkEcLj",
-      "poolCreatedAt": "2026-12-11T01:03:56Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.000003245026759904203,
-      "liquidityUsd": 2571.73143435382,
-      "volume24hUsd": 56.5418077986,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 3246.711495,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / WBTC",
+      "name": "Ansem",
+      "symbol": "Ansem",
+      "pairName": "Ansem / SOL",
       "authority": {
         "mintAuthority": false,
         "freezeAuthority": false,
@@ -216,35 +110,290 @@
       "score": 38,
       "verdict": "AVOID",
       "flags": [
-        "Thin liquidity ($2,572)",
+        "Thin liquidity ($3,154)",
         "Almost no trading yet",
         "Pool younger than 1 hour"
       ],
-      "brief": "MOONCAT (MOONCAT) launched 3m ago with $2.6K in the pool and $57 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($2,572); Almost no trading yet; Pool younger than 1 hour.",
+      "brief": "Ansem (Ansem) launched 1m ago with $3.2K in the pool and $25 of 24h volume. Flow: 12 buys vs 8 sells from 8 unique traders in 24h. Price is up 145.6% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($3,154); Almost no trading yet; Pool younger than 1 hour.",
       "aiBrief": null
     },
     {
-      "mint": "FPpstUgTyx238xZHiB6YBSDNeZuPNeHpYYKd3hHhpump",
-      "poolAddress": "AB5TLB6RKZn7Le75GA95fzhXjSQuvUiZPeicGMJD1idd",
-      "poolCreatedAt": "2026-12-11T01:03:51Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.000003641335717279564,
-      "liquidityUsd": 2515.76015850352,
-      "volume24hUsd": 1061.4617419689,
-      "priceChange24hPct": 26.199,
+      "mint": "GK77hvmBzubiYmt8GXyBqN6uDrJFiacnr4oM8aqZ4u7h",
+      "poolAddress": "HYn2xtb9jiEd4DoUoi58JuJd7tXJiZ23rzMKPp3YuqXU",
+      "poolCreatedAt": "2026-12-14T02:49:02Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.0000033595130209488438,
+      "liquidityUsd": 2754.3504,
+      "volume24hUsd": 1556.3455958795,
+      "priceChange24hPct": 4.096,
+      "txns24h": {
+        "buys": 5,
+        "sells": 14,
+        "buyers": 5,
+        "sellers": 11,
+        "uniqueTraders": 16
+      },
+      "fdvUsd": 3491.12616,
+      "marketCapUsd": null,
+      "name": "RIEMANN",
+      "symbol": "RIEMANN",
+      "pairName": "RIEMANN / ANT",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($2,754)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "RIEMANN (RIEMANN) launched 1m ago with $2.8K in the pool and $1.6K of 24h volume. Flow: 5 buys vs 14 sells from 16 unique traders in 24h. Price is up 4.1% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($2,754); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "5ufhj8LSa3qpTg7XMXdFwrQFznM7a5CzR3mxFbMupump",
+      "poolAddress": "TZQqBeyMuM5dTvnQPSJc8YCivxPRwe7QUj75FF4rHGu",
+      "poolCreatedAt": "2026-12-14T02:48:54Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.000002092664841467042,
+      "liquidityUsd": 1913.3703,
+      "volume24hUsd": 130.4323886448,
+      "priceChange24hPct": 51.116,
+      "txns24h": {
+        "buys": 15,
+        "sells": 8,
+        "buyers": 3,
+        "sellers": 2,
+        "uniqueTraders": 5
+      },
+      "fdvUsd": 4899.801806,
+      "marketCapUsd": null,
+      "name": "DICE",
+      "symbol": "DICE",
+      "pairName": "DICE / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 44,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,913)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "DICE (DICE) launched 1m ago with $1.9K in the pool and $130 of 24h volume. Flow: 15 buys vs 8 sells from 5 unique traders in 24h. Price is up 51.1% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,913); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "63zU14ym7otXm8kN1ismKTCTR62GYQJparmZCnSEpump",
+      "poolAddress": "9cmaL3DDegEpCg2gJtzo8txB7puxk2aweEvGA7U9KL7K",
+      "poolCreatedAt": "2026-12-14T02:49:09Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.0000018743041897122737,
+      "liquidityUsd": 1542.5237,
+      "volume24hUsd": 214.6803323839,
+      "priceChange24hPct": 4.576,
+      "txns24h": {
+        "buys": 7,
+        "sells": 2,
+        "buyers": 7,
+        "sellers": 2,
+        "uniqueTraders": 9
+      },
+      "fdvUsd": 1947.448329,
+      "marketCapUsd": null,
+      "name": "APC",
+      "symbol": "APC",
+      "pairName": "APC / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 44,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,543)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "APC (APC) launched 1m ago with $1.5K in the pool and $215 of 24h volume. Flow: 7 buys vs 2 sells from 9 unique traders in 24h. Price is up 4.6% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,543); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "GsrauZMZWF46JWWkrNwbUzbHVdqZsTDTD8GFqmakpump",
+      "poolAddress": "H5t4bmuzZRNrBZRBPPN5dD48CrhamgDW9eHv7DihCwGU",
+      "poolCreatedAt": "2026-12-14T02:48:52Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 9.762927449138238e-7,
+      "liquidityUsd": 1538.0645,
+      "volume24hUsd": 11.533435446,
+      "priceChange24hPct": -40.869,
+      "txns24h": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 1,
+        "uniqueTraders": 3
+      },
+      "fdvUsd": 1918.970156,
+      "marketCapUsd": null,
+      "name": "2027",
+      "symbol": "2027",
+      "pairName": "2027 / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 38,
+      "verdict": "AVOID",
+      "flags": [
+        "Thin liquidity ($1,538)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "2027 (2027) launched 1m ago with $1.5K in the pool and $12 of 24h volume. Flow: 3 buys vs 3 sells from 3 unique traders in 24h. Price is down 40.9% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,538); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "HbRGuLvLuKHSy6NPwrXcMBZSjVkp5rdTve7fGx5Spump",
+      "poolAddress": "HWyvRspE8EwS8LhcWDk7mLtu3yUhyq9o5X27ZpvxGZro",
+      "poolCreatedAt": "2026-12-14T02:48:33Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 0.0000016271540267509235,
+      "liquidityUsd": 1298.7773,
+      "volume24hUsd": 1045.2052222855,
+      "priceChange24hPct": -33.999,
+      "txns24h": {
+        "buys": 19,
+        "sells": 18,
+        "buyers": 19,
+        "sellers": 18,
+        "uniqueTraders": 37
+      },
+      "fdvUsd": 1627.154027,
+      "marketCapUsd": null,
+      "name": "TITS",
+      "symbol": "TITS",
+      "pairName": "TITS / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 53,
+      "verdict": "CAUTION",
+      "flags": [
+        "Thin liquidity ($1,299)",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "TITS (TITS) launched 2m ago with $1.3K in the pool and $1.0K of 24h volume. Flow: 19 buys vs 18 sells from 37 unique traders in 24h. Price is down 34.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,299); Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "5ToebTSPRzYXkhcMjcVKeD5A5QMBQpiXZXS2opwapump",
+      "poolAddress": "FPbA5TmDUNRJHJBdwSVS8iewQzkHVarePfmyECUcnUHD",
+      "poolCreatedAt": "2026-12-14T02:49:13Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 0.000003875871168021658,
+      "liquidityUsd": 1289.6402,
+      "volume24hUsd": 21.3871801392,
+      "priceChange24hPct": 60.775,
+      "txns24h": {
+        "buys": 4,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "uniqueTraders": 3
+      },
+      "fdvUsd": 5227.795044,
+      "marketCapUsd": null,
+      "name": "WEEDLEDIK",
+      "symbol": "WEEDLEDIK",
+      "pairName": "WEEDLEDIK / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 38,
+      "verdict": "AVOID",
+      "flags": [
+        "Thin liquidity ($1,290)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "WEEDLEDIK (WEEDLEDIK) launched 1m ago with $1.3K in the pool and $21 of 24h volume. Flow: 4 buys vs 1 sells from 3 unique traders in 24h. Price is up 60.8% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,290); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "28qMFzkTgYNRPzjEYcDkBFJtwZ59YTcUHqvF71Zdpump",
+      "poolAddress": "AP8ZaCNtmNbPhNfZzgSvGhjRtNhEAU2PSEAQwQhyhDke",
+      "poolCreatedAt": "2026-12-14T02:48:41Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 0.000001619137209957831,
+      "liquidityUsd": 1284.13772121756,
+      "volume24hUsd": 1.1429925622,
+      "priceChange24hPct": 0,
       "txns24h": {
         "buys": 1,
-        "sells": 2,
+        "sells": 0,
         "buyers": 1,
-        "sellers": 1,
-        "uniqueTraders": 2
+        "sellers": 0,
+        "uniqueTraders": 1
       },
-      "fdvUsd": 6189.65552,
+      "fdvUsd": 1619.13721,
       "marketCapUsd": null,
-      "name": "DOOYET",
-      "symbol": "DOOYET",
-      "pairName": "DOOYET / SOL",
+      "name": "👍",
+      "symbol": "👍",
+      "pairName": "👍 / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 38,
+      "verdict": "AVOID",
+      "flags": [
+        "Thin liquidity ($1,284)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour"
+      ],
+      "brief": "👍 (👍) launched 2m ago with $1.3K in the pool and $1 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,284); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "HbXvEZrkeFU4ncsJJGtg2ZBdVmNs4yZbyu95RtQRpump",
+      "poolAddress": "CasFZNfKnp96d7uC5G77qyLyV1XtkhFD4rhksHAxe2Bq",
+      "poolCreatedAt": "2026-12-14T02:48:18Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 0.0000018803045036002122,
+      "liquidityUsd": 1008.963,
+      "volume24hUsd": 1437.6097841393,
+      "priceChange24hPct": -3.443,
+      "txns24h": {
+        "buys": 28,
+        "sells": 22,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 12
+      },
+      "fdvUsd": 3760.609008,
+      "marketCapUsd": null,
+      "name": "wind",
+      "symbol": "wind",
+      "pairName": "wind / SOL",
       "authority": {
         "mintAuthority": false,
         "freezeAuthority": false,
@@ -253,733 +402,34 @@
       "score": 50,
       "verdict": "CAUTION",
       "flags": [
-        "Thin liquidity ($2,516)",
+        "Thin liquidity ($1,009)",
         "Pool younger than 1 hour"
       ],
-      "brief": "DOOYET (DOOYET) launched 3m ago with $2.5K in the pool and $1.1K of 24h volume. Flow: 1 buys vs 2 sells from 2 unique traders in 24h. Price is up 26.2% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($2,516); Pool younger than 1 hour.",
+      "brief": "wind (wind) launched 2m ago with $1.0K in the pool and $1.4K of 24h volume. Flow: 28 buys vs 22 sells from 12 unique traders in 24h. Price is down 3.4% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,009); Pool younger than 1 hour.",
       "aiBrief": null
     },
     {
-      "mint": "3mpRBuBD19LsQChuNnuE2Mps9qR9fy3CoJ8aZ3Ttpump",
-      "poolAddress": "C7oPPMxcaFSDCGEVPrPyE9fraY9Ne4FjWzUaqTzRCQhE",
-      "poolCreatedAt": "2026-12-11T01:03:53Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.000004992669640716304,
-      "liquidityUsd": 1766.2624,
-      "volume24hUsd": 20.441608039,
-      "priceChange24hPct": 65.927,
-      "txns24h": {
-        "buys": 5,
-        "sells": 1,
-        "buyers": 2,
-        "sellers": 1,
-        "uniqueTraders": 3
-      },
-      "fdvUsd": 7428.526198,
-      "marketCapUsd": null,
-      "name": "$MFRG",
-      "symbol": "$MFRG",
-      "pairName": "$MFRG / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,766)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "$MFRG ($MFRG) launched 3m ago with $1.8K in the pool and $20 of 24h volume. Flow: 5 buys vs 1 sells from 3 unique traders in 24h. Price is up 65.9% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,766); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "Dui2reeQ6av2hzNgoWmVvuP3kRidcyjmrcntrnvEpump",
-      "poolAddress": "8ar7Ni75DXUqbwjbkA93Ly3d7XoMxyfSYuThWuNyt6M",
-      "poolCreatedAt": "2026-12-11T01:04:00Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000028912804605908445,
-      "liquidityUsd": 1738.8089561872,
-      "volume24hUsd": 0.8712986959,
-      "priceChange24hPct": 39.188,
-      "txns24h": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "uniqueTraders": 2
-      },
-      "fdvUsd": 4603.391162,
-      "marketCapUsd": null,
-      "name": "JUMP",
-      "symbol": "JUMP",
-      "pairName": "JUMP / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,739)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "JUMP (JUMP) launched 3m ago with $1.7K in the pool and $1 of 24h volume. Flow: 1 buys vs 1 sells from 2 unique traders in 24h. Price is up 39.2% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,739); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "94knViUKm7gLNHUZFxJwwuPmqb83CrzHiS96Dpb2pump",
-      "poolAddress": "6SLQPAPkSzUSdRgWbVuGuufgiE4rM11R2JB8Qv6VKTJv",
-      "poolCreatedAt": "2026-12-11T01:03:58Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000016731283569767358,
-      "liquidityUsd": 1439.5892,
-      "volume24hUsd": 304.3024108905,
-      "priceChange24hPct": 3.783,
-      "txns24h": {
-        "buys": 5,
-        "sells": 6,
-        "buyers": 5,
-        "sellers": 5,
-        "uniqueTraders": 10
-      },
-      "fdvUsd": 1762.687721,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 44,
-      "verdict": "CAUTION",
-      "flags": [
-        "Thin liquidity ($1,440)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "MOONCAT (MOONCAT) launched 3m ago with $1.4K in the pool and $304 of 24h volume. Flow: 5 buys vs 6 sells from 10 unique traders in 24h. Price is up 3.8% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,440); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "D8AwyKTCvL2QB1U1o2e3gsJFdcmRiShBQzEcMDi4pump",
-      "poolAddress": "5Nq5rWAStaqgcjewqxq1x57qoaYDSYzjZA2BPaGF463p",
-      "poolCreatedAt": "2026-12-11T01:04:20Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.000001817785875810815,
-      "liquidityUsd": 1437.45503173815,
-      "volume24hUsd": 185.0326971482,
-      "priceChange24hPct": 6.97,
-      "txns24h": {
-        "buys": 2,
-        "sells": 1,
-        "buyers": 2,
-        "sellers": 1,
-        "uniqueTraders": 3
-      },
-      "fdvUsd": 1815.125928,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 44,
-      "verdict": "CAUTION",
-      "flags": [
-        "Thin liquidity ($1,437)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "MOONCAT (MOONCAT) launched 2m ago with $1.4K in the pool and $185 of 24h volume. Flow: 2 buys vs 1 sells from 3 unique traders in 24h. Price is up 7.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,437); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "ByTar1Up1T7FRGxNFAa9xHqnY6WnN7FuvzVyKsyQpump",
-      "poolAddress": "CSGPzXCThwNAn92EeSwQFnU9n6wgaS5SmnXyVyF2NE2W",
-      "poolCreatedAt": "2026-12-11T01:04:11Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.0000017582033846841366,
-      "liquidityUsd": 1393.56456842948,
-      "volume24hUsd": 2.0213265822,
-      "priceChange24hPct": -21.262,
-      "txns24h": {
-        "buys": 0,
-        "sells": 3,
-        "buyers": 0,
-        "sellers": 1,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 2965.254674,
-      "marketCapUsd": null,
-      "name": "FOMOCAT",
-      "symbol": "FOMOCAT",
-      "pairName": "FOMOCAT / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,394)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "FOMOCAT (FOMOCAT) launched 2m ago with $1.4K in the pool and $2 of 24h volume. Flow: 0 buys vs 3 sells from 1 unique traders in 24h. Price is down 21.3% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,394); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "EDYkrgayuq78gDpXggbo1CuahGSQkRFZkiqLxTptpump",
-      "poolAddress": "CY5Kj51urK6tJySVp5vnKQRMTe3YukURscaa3Bqru9wr",
-      "poolCreatedAt": "2026-12-11T01:04:21Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.0000016985890750838658,
-      "liquidityUsd": 1348.0934,
-      "volume24hUsd": 119.640735328,
-      "priceChange24hPct": 0.103,
+      "mint": "9PeFZtDVY3nnsAN52EZDsQaXAMdsRybSZahH2ggQpump",
+      "poolAddress": "7eads5jyqv3MzjAUmJwrjSqtQaLychHuFtCJ9qr7ak84",
+      "poolCreatedAt": "2026-12-14T02:49:11Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 9.41470957915578e-7,
+      "liquidityUsd": 817.3777,
+      "volume24hUsd": 6.232183712,
+      "priceChange24hPct": -38.67,
       "txns24h": {
         "buys": 3,
-        "sells": 2,
-        "buyers": 3,
-        "sellers": 2,
-        "uniqueTraders": 5
-      },
-      "fdvUsd": 1698.589075,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 44,
-      "verdict": "CAUTION",
-      "flags": [
-        "Thin liquidity ($1,348)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "MOONCAT (MOONCAT) launched 2m ago with $1.3K in the pool and $120 of 24h volume. Flow: 3 buys vs 2 sells from 5 unique traders in 24h. Price is up 0.1% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,348); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "BRGDkiBPas96eFRZNUZ2CTo3AuJSzgG6kbCrD5xqpump",
-      "poolAddress": "GeK2drPxmUMtm6593BxmZa7AwsqktSy5Svwfosb3ieK9",
-      "poolCreatedAt": "2026-12-11T01:03:59Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000016983749094132983,
-      "liquidityUsd": 1346.9772486949,
-      "volume24hUsd": 58.083068502,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 1,
-        "buyers": 0,
-        "sellers": 1,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 1698.374909,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,347)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "MOONCAT (MOONCAT) launched 3m ago with $1.3K in the pool and $58 of 24h volume. Flow: 0 buys vs 1 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,347); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "Gvix2nxdP8GQEh1wUV84z5vQ81heZ1GpkhjWz5jBpump",
-      "poolAddress": "Byd4LGbV4KdKg6t6EUxr8xUhgLsvZ5HW1aTzs94h89B5",
-      "poolCreatedAt": "2026-12-11T01:04:00Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.000001698370002062907,
-      "liquidityUsd": 1346.24704324725,
-      "volume24hUsd": 58.0829006745,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 0,
-        "sells": 1,
-        "buyers": 0,
-        "sellers": 1,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 1698.370002,
-      "marketCapUsd": null,
-      "name": "MOONCAT",
-      "symbol": "MOONCAT",
-      "pairName": "MOONCAT / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,346)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "MOONCAT (MOONCAT) launched 3m ago with $1.3K in the pool and $58 of 24h volume. Flow: 0 buys vs 1 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,346); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "3u7itrwnb6X3zyNc2AZsZgoGAoR8fBoZLts77ocWpump",
-      "poolAddress": "C1UmTkBnxm1w9zfU7tFx7SfBFAdNxhPA8cDUe23ubYQD",
-      "poolCreatedAt": "2026-12-11T01:03:53Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000016651117124111835,
-      "liquidityUsd": 1318.36017548674,
-      "volume24hUsd": 1.9694861013,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 2,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 1662.359909,
-      "marketCapUsd": null,
-      "name": "$DEVBTC",
-      "symbol": "$DEVBTC",
-      "pairName": "$DEVBTC / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,318)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "$DEVBTC ($DEVBTC) launched 3m ago with $1.3K in the pool and $2 of 24h volume. Flow: 2 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,318); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "8g2mfAcm5Caba9pBWLWdVDaPKWcHPmArfPXRCcJbpump",
-      "poolAddress": "8pajzHVaSMFhL7pu3n6Eth67Wcv7CLuwSKSwfdZb7Snb",
-      "poolCreatedAt": "2026-12-11T01:04:13Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.0000019016606254634294,
-      "liquidityUsd": 1315.81948721403,
-      "volume24hUsd": 17.4102403852,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 1659.083958,
-      "marketCapUsd": null,
-      "name": "TAPWORKER",
-      "symbol": "TAPWORKER",
-      "pairName": "TAPWORKER / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,316)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "TAPWORKER (TAPWORKER) launched 2m ago with $1.3K in the pool and $17 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,316); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "3T2jVRhn5xUwbUs5WRETmHoYdM4YfWEnGKg7TPtCpump",
-      "poolAddress": "9qvAaVDsQjm6292e3PQv7uVSJt5vF1gKzHLPYUVrxXWD",
-      "poolCreatedAt": "2026-12-11T01:04:12Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.0000011800963065255694,
-      "liquidityUsd": 1308.7578857491,
-      "volume24hUsd": 0.988325655,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 3300.38202,
-      "marketCapUsd": null,
-      "name": "SCRVAN",
-      "symbol": "SCRVAN",
-      "pairName": "SCRVAN / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,309)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "SCRVAN (SCRVAN) launched 2m ago with $1.3K in the pool and $1 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,309); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "FgQgST5dcviiYKzQW3A5aaQ7iRdf5YHiWHXAWVJjpump",
-      "poolAddress": "3LVoqTNnvzLETDyyHKJT5uhttb2fsiLUb5ksuuiUxP2C",
-      "poolCreatedAt": "2026-12-11T01:03:48Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000016482391959053954,
-      "liquidityUsd": 1307.21850627257,
-      "volume24hUsd": 4.2675579773,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 1648.239196,
-      "marketCapUsd": null,
-      "name": "1940",
-      "symbol": "1940",
-      "pairName": "1940 / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,307)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "1940 (1940) launched 3m ago with $1.3K in the pool and $4 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,307); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "FkGha2GLForqCmCU2uTPD5YjERJqqn1DCbbiuyPQpump",
-      "poolAddress": "6YqeAwwUZpJu2xZ1k4xn2gFWsHd9xiH4JdVCKQkXABDg",
-      "poolCreatedAt": "2026-12-11T01:04:00Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000015524892342094646,
-      "liquidityUsd": 1241.8837,
-      "volume24hUsd": 702.5957682529,
-      "priceChange24hPct": -7.359,
-      "txns24h": {
-        "buys": 45,
-        "sells": 33,
-        "buyers": 6,
-        "sellers": 5,
-        "uniqueTraders": 11
-      },
-      "fdvUsd": 3104.978468,
-      "marketCapUsd": null,
-      "name": "sh",
-      "symbol": "sh",
-      "pairName": "sh / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 44,
-      "verdict": "CAUTION",
-      "flags": [
-        "Thin liquidity ($1,242)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "sh (sh) launched 3m ago with $1.2K in the pool and $703 of 24h volume. Flow: 45 buys vs 33 sells from 11 unique traders in 24h. Price is down 7.4% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,242); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "EYRQZHvX7S761Gdy77GqqEJAiyogH41atx7ZbbnFpump",
-      "poolAddress": "3ErBdEbZoW1QkXxgkGNitqQgndXXYCxB65gPFHGPsFzy",
-      "poolCreatedAt": "2026-12-11T01:04:02Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 0.0000014015803147295001,
-      "liquidityUsd": 1111.64383571069,
-      "volume24hUsd": 0.6631886318,
-      "priceChange24hPct": 0,
-      "txns24h": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "uniqueTraders": 1
-      },
-      "fdvUsd": 3311.101214,
-      "marketCapUsd": null,
-      "name": "DOOYET",
-      "symbol": "DOOYET",
-      "pairName": "DOOYET / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 38,
-      "verdict": "AVOID",
-      "flags": [
-        "Thin liquidity ($1,112)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "DOOYET (DOOYET) launched 3m ago with $1.1K in the pool and $1 of 24h volume. Flow: 1 buys vs 0 sells from 1 unique traders in 24h. Price is up 0.0% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Thin liquidity ($1,112); Almost no trading yet; Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "BTKyzJHaYjtCrotDRu3kt6BQcEjJ6kg2qfmmBYyWpump",
-      "poolAddress": "EVeFcn3fK7NYo5V7rn4wjafaALwHV2oiXiYUPpfyd6s9",
-      "poolCreatedAt": "2026-12-11T01:04:14Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 0.0000012488584697927792,
-      "liquidityUsd": 938.9061,
-      "volume24hUsd": 556.2748253566,
-      "priceChange24hPct": -24.994,
-      "txns24h": {
-        "buys": 47,
-        "sells": 32,
-        "buyers": 8,
-        "sellers": 4,
-        "uniqueTraders": 12
-      },
-      "fdvUsd": 2497.71694,
-      "marketCapUsd": null,
-      "name": "SPACEMOON",
-      "symbol": "SPACEMOON",
-      "pairName": "SPACEMOON / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 34,
-      "verdict": "AVOID",
-      "flags": [
-        "Very thin liquidity ($939)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "SPACEMOON (SPACEMOON) launched 2m ago with $939 in the pool and $556 of 24h volume. Flow: 47 buys vs 32 sells from 12 unique traders in 24h. Price is down 25.0% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($939); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "BLxwkBPiZkK9Cyn4bbbvPSVd7RqbUPrQ79rKsPHfpump",
-      "poolAddress": "HXzaH8xgUmrhSQRThQ4YiempaRvUp3oPR1RkbtSUYqce",
-      "poolCreatedAt": "2026-12-11T01:03:51Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 3.540037248070723e-7,
-      "liquidityUsd": 853.6823,
-      "volume24hUsd": 278.2952979302,
-      "priceChange24hPct": -36.252,
-      "txns24h": {
-        "buys": 11,
-        "sells": 8,
-        "buyers": 4,
-        "sellers": 2,
-        "uniqueTraders": 6
-      },
-      "fdvUsd": 2298.518944,
-      "marketCapUsd": null,
-      "name": "CLOSET",
-      "symbol": "CLOSET",
-      "pairName": "CLOSET / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 34,
-      "verdict": "AVOID",
-      "flags": [
-        "Very thin liquidity ($854)",
-        "Pool younger than 1 hour"
-      ],
-      "brief": "CLOSET (CLOSET) launched 3m ago with $854 in the pool and $278 of 24h volume. Flow: 11 buys vs 8 sells from 6 unique traders in 24h. Price is down 36.3% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($854); Pool younger than 1 hour.",
-      "aiBrief": null
-    },
-    {
-      "mint": "GHV1WGH87RWzgWaJMgBX8NcaVGozncV2kzqfdW72pump",
-      "poolAddress": "2mSJQNgazRuE17sQiFmeJbvMpPsccLz3FqXG6jyP7dhY",
-      "poolCreatedAt": "2026-12-11T01:03:41Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 6.467137192783157e-7,
-      "liquidityUsd": 632.7397,
-      "volume24hUsd": 34.2023012536,
-      "priceChange24hPct": -60.905,
-      "txns24h": {
-        "buys": 14,
-        "sells": 12,
-        "buyers": 5,
-        "sellers": 3,
-        "uniqueTraders": 8
-      },
-      "fdvUsd": 1293.4274386,
-      "marketCapUsd": null,
-      "name": "RTRD",
-      "symbol": "RTRD",
-      "pairName": "RTRD / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 23,
-      "verdict": "AVOID",
-      "flags": [
-        "Very thin liquidity ($633)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour",
-        "Down -61% in 24h"
-      ],
-      "brief": "RTRD (RTRD) launched 3m ago with $633 in the pool and $34 of 24h volume. Flow: 14 buys vs 12 sells from 8 unique traders in 24h. Price is down 60.9% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($633); Almost no trading yet; Pool younger than 1 hour; Down -61% in 24h.",
-      "aiBrief": null
-    },
-    {
-      "mint": "FUPArF9EujZ96dbNykw7x4RK6H9vKQ568vKyNztEpump",
-      "poolAddress": "5XN6JmYLhoM7y4FNSfnqFoXN1csX4VLBFKQcBZBYCAtN",
-      "poolCreatedAt": "2026-12-11T01:04:01Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 3.416465146953948e-7,
-      "liquidityUsd": 478.502,
-      "volume24hUsd": 9.8516779416,
-      "priceChange24hPct": -79.251,
-      "txns24h": {
-        "buys": 5,
-        "sells": 7,
-        "buyers": 2,
-        "sellers": 1,
-        "uniqueTraders": 3
-      },
-      "fdvUsd": 683.2930294,
-      "marketCapUsd": null,
-      "name": "Ak",
-      "symbol": "Ak",
-      "pairName": "Ak / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 23,
-      "verdict": "AVOID",
-      "flags": [
-        "Very thin liquidity ($479)",
-        "Almost no trading yet",
-        "Pool younger than 1 hour",
-        "Down -79% in 24h"
-      ],
-      "brief": "Ak (Ak) launched 3m ago with $479 in the pool and $10 of 24h volume. Flow: 5 buys vs 7 sells from 3 unique traders in 24h. Price is down 79.3% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($479); Almost no trading yet; Pool younger than 1 hour; Down -79% in 24h.",
-      "aiBrief": null
-    },
-    {
-      "mint": "5bcQpRBaqLC45fHKdS8qTEcFffM94i1zh6c18VARpump",
-      "poolAddress": "6UywoCAwoYedHoSfpccVLaKFy19yBMRQdPGRoN8XesWo",
-      "poolCreatedAt": "2026-12-11T01:03:43Z",
-      "ageMinutes": 3,
-      "ageLabel": "3m ago",
-      "priceUsd": 1.2254897002553306e-7,
-      "liquidityUsd": 374.2632,
-      "volume24hUsd": 246.5194655936,
-      "priceChange24hPct": -93.292,
-      "txns24h": {
-        "buys": 30,
-        "sells": 34,
-        "buyers": 8,
-        "sellers": 6,
-        "uniqueTraders": 14
-      },
-      "fdvUsd": 221.8411476,
-      "marketCapUsd": null,
-      "name": "speedrun",
-      "symbol": "speedrun",
-      "pairName": "speedrun / SOL",
-      "authority": {
-        "mintAuthority": false,
-        "freezeAuthority": false,
-        "unknown": false
-      },
-      "score": 24,
-      "verdict": "AVOID",
-      "flags": [
-        "Very thin liquidity ($374)",
-        "Pool younger than 1 hour",
-        "Down -93% in 24h"
-      ],
-      "brief": "speedrun (speedrun) launched 3m ago with $374 in the pool and $247 of 24h volume. Flow: 30 buys vs 34 sells from 14 unique traders in 24h. Price is down 93.3% since the pool opened 3m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($374); Pool younger than 1 hour; Down -93% in 24h.",
-      "aiBrief": null
-    },
-    {
-      "mint": "8HGXGDkhx5PJxq8gyyJGQj6by6xiqXBBngFUVyeMpump",
-      "poolAddress": "78jfyMvmTAkcwR8xau2UQ1qMLn7J2x3poUdteUjCeJsv",
-      "poolCreatedAt": "2026-12-11T01:04:05Z",
-      "ageMinutes": 2,
-      "ageLabel": "2m ago",
-      "priceUsd": 6.853354419814105e-7,
-      "liquidityUsd": 355.61733284728,
-      "volume24hUsd": 72.0198775144,
-      "priceChange24hPct": 2.567,
-      "txns24h": {
-        "buys": 1,
-        "sells": 1,
+        "sells": 3,
         "buyers": 1,
         "sellers": 1,
         "uniqueTraders": 2
       },
-      "fdvUsd": 3483.741446,
+      "fdvUsd": 1995.7636366,
       "marketCapUsd": null,
-      "name": "MAYBIL",
-      "symbol": "MAYBIL",
-      "pairName": "MAYBIL / SOL",
+      "name": "OneMore",
+      "symbol": "OneMore",
+      "pairName": "OneMore / SOL",
       "authority": {
         "mintAuthority": false,
         "freezeAuthority": false,
@@ -988,11 +438,236 @@
       "score": 28,
       "verdict": "AVOID",
       "flags": [
-        "Very thin liquidity ($356)",
+        "Very thin liquidity ($817)",
         "Almost no trading yet",
         "Pool younger than 1 hour"
       ],
-      "brief": "MAYBIL (MAYBIL) launched 2m ago with $356 in the pool and $72 of 24h volume. Flow: 1 buys vs 1 sells from 2 unique traders in 24h. Price is up 2.6% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($356); Almost no trading yet; Pool younger than 1 hour.",
+      "brief": "OneMore (OneMore) launched 1m ago with $817 in the pool and $6 of 24h volume. Flow: 3 buys vs 3 sells from 2 unique traders in 24h. Price is down 38.7% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($817); Almost no trading yet; Pool younger than 1 hour.",
+      "aiBrief": null
+    },
+    {
+      "mint": "BLCDJ6ZsqnQfCimhe4vtDDrpifdztTHTGEx7PjPepump",
+      "poolAddress": "AWatsoSiB8SSLog8vEbQ9sYqg23SqADNer38bSUBBheo",
+      "poolCreatedAt": "2026-12-14T02:49:01Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 2.7541893706548176e-7,
+      "liquidityUsd": 733.6635,
+      "volume24hUsd": 42.5667861619,
+      "priceChange24hPct": -76.6,
+      "txns24h": {
+        "buys": 9,
+        "sells": 11,
+        "buyers": 7,
+        "sellers": 3,
+        "uniqueTraders": 10
+      },
+      "fdvUsd": 764.6160852,
+      "marketCapUsd": null,
+      "name": "SHAMROCK",
+      "symbol": "SHAMROCK",
+      "pairName": "SHAMROCK / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 23,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($734)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour",
+        "Down -77% in 24h"
+      ],
+      "brief": "SHAMROCK (SHAMROCK) launched 1m ago with $734 in the pool and $43 of 24h volume. Flow: 9 buys vs 11 sells from 10 unique traders in 24h. Price is down 76.6% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($734); Almost no trading yet; Pool younger than 1 hour; Down -77% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "SuHc2d75sqGvhcdnaMMJXQ16qujJeShEMVXvjanpump",
+      "poolAddress": "4WN9nbGPCQKqqDmSMjxUXsqRbmdaQPFL4E4sExArznni",
+      "poolCreatedAt": "2026-12-14T02:48:54Z",
+      "ageMinutes": 1,
+      "ageLabel": "1m ago",
+      "priceUsd": 7.434848883648025e-7,
+      "liquidityUsd": 616.5873,
+      "volume24hUsd": 265.2934153815,
+      "priceChange24hPct": -56.849,
+      "txns24h": {
+        "buys": 5,
+        "sells": 6,
+        "buyers": 4,
+        "sellers": 4,
+        "uniqueTraders": 8
+      },
+      "fdvUsd": 1486.9697768,
+      "marketCapUsd": null,
+      "name": "ULTRA",
+      "symbol": "ULTRA",
+      "pairName": "ULTRA / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 29,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($617)",
+        "Pool younger than 1 hour",
+        "Down -57% in 24h"
+      ],
+      "brief": "ULTRA (ULTRA) launched 1m ago with $617 in the pool and $265 of 24h volume. Flow: 5 buys vs 6 sells from 8 unique traders in 24h. Price is down 56.8% since the pool opened 1m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($617); Pool younger than 1 hour; Down -57% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "GfcNJPWKXGJNGgF41EBETf1AGAVLXe3jY798KD3gpump",
+      "poolAddress": "8REdZxxXfnJx8sTkvKvgisZHWwU4vqfCXjAz7kh5yxgv",
+      "poolCreatedAt": "2026-12-14T02:48:22Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 1.2276818707024804e-7,
+      "liquidityUsd": 611.0498,
+      "volume24hUsd": 189.7248275831,
+      "priceChange24hPct": -58.129,
+      "txns24h": {
+        "buys": 44,
+        "sells": 34,
+        "buyers": 5,
+        "sellers": 4,
+        "uniqueTraders": 9
+      },
+      "fdvUsd": 1358.4757424,
+      "marketCapUsd": null,
+      "name": "drop",
+      "symbol": "drop",
+      "pairName": "drop / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 21,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($611)",
+        "Bot-like: many txns from few traders",
+        "Pool younger than 1 hour",
+        "Down -58% in 24h"
+      ],
+      "brief": "drop (drop) launched 2m ago with $611 in the pool and $190 of 24h volume. Flow: 44 buys vs 34 sells from 9 unique traders in 24h. Price is down 58.1% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($611); Bot-like: many txns from few traders; Pool younger than 1 hour; Down -58% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "8WhYzNise3uRG3kScvNuSQTx7XHrnfufqVQJngLHpump",
+      "poolAddress": "6B67Jim6tZak8UhP6Yy82psK8x4bYAKzNA1n5esXFoag",
+      "poolCreatedAt": "2026-12-14T02:48:31Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 7.505623090322289e-7,
+      "liquidityUsd": 299.1394,
+      "volume24hUsd": 431.1846525685,
+      "priceChange24hPct": -79.466,
+      "txns24h": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 13,
+        "sellers": 10,
+        "uniqueTraders": 23
+      },
+      "fdvUsd": 669.3247132,
+      "marketCapUsd": null,
+      "name": "500x",
+      "symbol": "500x",
+      "pairName": "500x / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 32,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($299)",
+        "Pool younger than 1 hour",
+        "Down -79% in 24h"
+      ],
+      "brief": "500x (500x) launched 2m ago with $299 in the pool and $431 of 24h volume. Flow: 44 buys vs 33 sells from 23 unique traders in 24h. Price is down 79.5% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($299); Pool younger than 1 hour; Down -79% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "3sLs4CdvfmXX6HtsmizxxAK2btN5f7tejCAcbrjjpump",
+      "poolAddress": "GAneuKSDSP6vpWAAestayzEncuapz9CWbFBtbVHL4Uk7",
+      "poolCreatedAt": "2026-12-14T02:48:23Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 2.4830095646411354e-7,
+      "liquidityUsd": 263.8989,
+      "volume24hUsd": 181.7328689247,
+      "priceChange24hPct": -88.57,
+      "txns24h": {
+        "buys": 22,
+        "sells": 22,
+        "buyers": 4,
+        "sellers": 4,
+        "uniqueTraders": 8
+      },
+      "fdvUsd": 370.3314096,
+      "marketCapUsd": null,
+      "name": "WEEDLEDIK",
+      "symbol": "WEEDLEDIK",
+      "pairName": "WEEDLEDIK / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 29,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($264)",
+        "Pool younger than 1 hour",
+        "Down -89% in 24h"
+      ],
+      "brief": "WEEDLEDIK (WEEDLEDIK) launched 2m ago with $264 in the pool and $182 of 24h volume. Flow: 22 buys vs 22 sells from 8 unique traders in 24h. Price is down 88.6% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($264); Pool younger than 1 hour; Down -89% in 24h.",
+      "aiBrief": null
+    },
+    {
+      "mint": "32njhYj1hsYFa9qWq13wknzeLkEWuL6CHq1yne7bpump",
+      "poolAddress": "4pVrh7Dvd2HBZBBp21HgCExp327Yv3ESmM9JsurrypmA",
+      "poolCreatedAt": "2026-12-14T02:48:23Z",
+      "ageMinutes": 2,
+      "ageLabel": "2m ago",
+      "priceUsd": 1.7012249080990024e-7,
+      "liquidityUsd": 183.2952,
+      "volume24hUsd": 75.8097295306,
+      "priceChange24hPct": -89.508,
+      "txns24h": {
+        "buys": 10,
+        "sells": 17,
+        "buyers": 5,
+        "sellers": 4,
+        "uniqueTraders": 9
+      },
+      "fdvUsd": 340.2449816,
+      "marketCapUsd": null,
+      "name": "2027",
+      "symbol": "2027",
+      "pairName": "2027 / SOL",
+      "authority": {
+        "mintAuthority": false,
+        "freezeAuthority": false,
+        "unknown": false
+      },
+      "score": 23,
+      "verdict": "AVOID",
+      "flags": [
+        "Very thin liquidity ($183)",
+        "Almost no trading yet",
+        "Pool younger than 1 hour",
+        "Down -90% in 24h"
+      ],
+      "brief": "2027 (2027) launched 2m ago with $183 in the pool and $76 of 24h volume. Flow: 10 buys vs 17 sells from 9 unique traders in 24h. Price is down 89.5% since the pool opened 2m ago. On-chain check: mint and freeze authorities are renounced — the team cannot inflate supply or freeze holders. Flags: Very thin liquidity ($183); Almost no trading yet; Pool younger than 1 hour; Down -90% in 24h.",
       "aiBrief": null
     }
   ]
